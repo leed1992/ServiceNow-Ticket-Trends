@@ -2,6 +2,10 @@
 """
 ServiceNow Ticket Trends — optimized with taskbar icon fix (Windows AppUserModelID).
 Save as a .py file in the same folder as logo.ico (or adjust LOGO_PATH).
+
+This variant prompts you with a Save dialog when exporting analysis or augmented files,
+so you can choose where to save them on your local machine instead of writing to the
+project folder automatically.
 """
 import sys
 import os
@@ -630,9 +634,9 @@ class TrendsApp(QtWidgets.QMainWindow):
         btn_export_analysis.clicked.connect(self.export_excel)
         btn_export_augmented = QtWidgets.QPushButton("Export Original + Category Columns")
         btn_export_augmented.clicked.connect(self.export_augmented)
-        exportTab.layout().addRow(QtWidgets.QLabel("Analysis file path"), self.pathEdit)
+        exportTab.layout().addRow(QtWidgets.QLabel("Analysis file path (default suggested)"), self.pathEdit)
         exportTab.layout().addRow(btn_export_analysis)
-        exportTab.layout().addRow(QtWidgets.QLabel("Augmented data file path (original + categories)"), self.augPathEdit)
+        exportTab.layout().addRow(QtWidgets.QLabel("Augmented data file path (default suggested)"), self.augPathEdit)
         exportTab.layout().addRow(QtWidgets.QLabel("Category column prefix (will be appended before field name)"), self.categoryPrefixEdit)
         exportTab.layout().addRow(btn_export_augmented)
         tabs.addTab(exportTab, "Export")
@@ -714,78 +718,53 @@ class TrendsApp(QtWidgets.QMainWindow):
         if not self.analysis:
             QtWidgets.QMessageBox.warning(self, "No analysis", "Run analysis before exporting.")
             return
-        out_path = self.pathEdit.text().strip() or EXPORT_FILE_DEFAULT
+
+        # Suggest default path from the text field but always ask where to save
+        suggested = self.pathEdit.text().strip() or EXPORT_FILE_DEFAULT
+        path, _ = QtWidgets.QFileDialog.getSaveFileName(self, "Save analysis as", suggested, "Excel files (*.xlsx *.xls);;All files (*)")
+        if not path:
+            return
+
         try:
-            export_to_excel(self.analysis, out_path)
-            QtWidgets.QMessageBox.information(self, "Exported", f"Excel exported to:\n{out_path}")
+            export_to_excel(self.analysis, path)
+            QtWidgets.QMessageBox.information(self, "Exported", f"Analysis exported to:\n{path}")
         except Exception as e:
             QtWidgets.QMessageBox.critical(self, "Export failed", str(e))
 
     def export_augmented(self):
-        if self.df is None or self.augmented_df is None:
-            QtWidgets.QMessageBox.warning(self, "No augmented data", "Run analysis to generate categories first.")
+        if self.augmented_df is None:
+            QtWidgets.QMessageBox.warning(self, "No augmented data", "Run analysis to generate augmented data before exporting.")
             return
-        out_path = self.augPathEdit.text().strip() or EXPORT_AUGMENTED_DEFAULT
-        category_prefix = self.categoryPrefixEdit.text().strip() or "category_"
+
+        suggested = self.augPathEdit.text().strip() or EXPORT_AUGMENTED_DEFAULT
+        path, _ = QtWidgets.QFileDialog.getSaveFileName(self, "Save augmented data as", suggested, "Excel files (*.xlsx *.xls);;CSV files (*.csv);;All files (*)")
+        if not path:
+            return
+
+        prefix = self.categoryPrefixEdit.text().strip() or "category_"
         try:
-            export_augmented_file(self.df, self.augmented_df, out_path, category_prefix)
-            QtWidgets.QMessageBox.information(self, "Exported", f"Augmented file exported to:\n{out_path}\nCategory prefix: {category_prefix}")
-        except RuntimeError as rexc:
-            QtWidgets.QMessageBox.warning(self, "Excel export failed, fallback written", str(rexc))
+            export_augmented_file(self.df, self.augmented_df, path, category_prefix=prefix)
+            QtWidgets.QMessageBox.information(self, "Exported", f"Augmented data exported to:\n{path}")
         except Exception as e:
             QtWidgets.QMessageBox.critical(self, "Export failed", str(e))
 
-    def on_templates_changed(self, _templates):
-        if self.df is not None:
-            self.run_analysis()
-
-# ---------------- Windows taskbar AppID helper ----------------
-def _set_windows_appid(app_id: str):
-    """
-    On Windows set a distinct AppUserModelID so the taskbar shows the application icon
-    and groups windows correctly. Call before creating the main window and set QApplication icon.
-    """
-    if sys.platform != "win32":
-        return
-    try:
-        # Set AppUserModelID for current process
-        import ctypes
-        ctypes.windll.shell32.SetCurrentProcessExplicitAppUserModelID(app_id)
-    except Exception:
+    def on_templates_changed(self, templates):
+        # no-op for now; could re-run analysis automatically if desired
         pass
 
 def main():
-    # If running on Windows, set AppUserModelID before creating the QApplication
-    if sys.platform == "win32":
-        # Choose an app id unique to your application
-        appid = "com.example.servicenow.tickettrends"  # change to your company/app id if desired
-        _set_windows_appid(appid)
-
     app = QtWidgets.QApplication(sys.argv)
-
-    # Set global application icon (taskbar/window) using absolute path
+    # On Windows, set AppUserModelID to ensure taskbar icon grouping works (if desired)
     try:
-        abs_icon = os.path.abspath(LOGO_PATH)
-        app_icon = QtGui.QIcon(abs_icon)
-        if not app_icon.isNull():
-            app.setWindowIcon(app_icon)
+        if sys.platform.startswith("win"):
+            import ctypes
+            myappid = "com.example.servicenowtrends"
+            ctypes.windll.shell32.SetCurrentProcessExplicitAppUserModelID(myappid)
     except Exception:
         pass
 
-    app.setApplicationName(APP_TITLE)
-
-    w = TrendsApp()
-
-    # Ensure main window icon is set (again) with absolute path before show
-    try:
-        abs_icon = os.path.abspath(LOGO_PATH)
-        icon = QtGui.QIcon(abs_icon)
-        if not icon.isNull():
-            w.setWindowIcon(icon)
-    except Exception:
-        pass
-
-    w.show()
+    win = TrendsApp()
+    win.show()
     sys.exit(app.exec())
 
 if __name__ == "__main__":
