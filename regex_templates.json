@@ -1,0 +1,2518 @@
+{
+  "current": {
+    "short_description": {
+      "Installation & Update": [
+        "\\b(update failed|update error|patch failed|patch error|auto[- ]?install|installation (error|issue)|install failed|install error|version mismatch|update pop[- ]?up|upgrade|hotfix|setup failed|deployment issue|update pending|update required|update not applied|reinstallation required|failed deployment|connector issue|install|uninstall|update fails|requesting|intune|latest version|updating|downloading|download|unable to download)\\b"
+      ],
+      "License & Activation": [
+        "\\b(license expired|license issue|license not found|license invalid|subscription expired|viewer mode|flexnet (error|issue)|activation (fail(ed)?|error|issue)|serial key|product key|registration failed|activation code|license unavailable|license manager error|no active subscription|fetch license|plugin license|License|access|login|expired)\\b"
+      ],
+      "Cloud Access & ACC": [
+        "\\b(acc access|autodesk construction cloud|autodesk cloud|cloud (sync|issue|error|timeout|disconnected|unavailable)|bim360|bim 360|bim 360 error|cloud login|cloud authentication|cloud upload fail|cloud model|autodesk docs|not a member|revit link missing|cloud worksharing)\\b"
+      ],
+      "Plugin / Add-in / Tools": [
+        "\\b(plugin (install|error|issue|request)|add[- ]?in|addin|pyrevit|revizto|rhino inside|extension|toolset|third[- ]?party plugin|plugin missing|plugin failed|addin not loading|add-in error|prosheet|toolkit manager|stabicad|tekla|diroots|rtv tools|axis plugin|rhino plug|ProjectWise|Bluebeam|Synchro|MM-MIC|RTVtools|GRAITEC)\\b"
+      ],
+      "Application Errors & Crashes": [
+        "\\b(revit (not opening|does not open|won't open|closes|crash|crashes|fatal error|not launching|hangs|stops working|shuts|worker)|application (error|crash|issue)|app (crash|error)|unexpected shutdown|program not responding|application freeze|software stopped|runtime error|fatal exception|dll error|stack trace|database problem|licensing service|not responding|crashing|shutting down|laptop hanging|crashed|not working|cannot load|automatically closed|shut down automatically|graphic|system failure|opening|failed|fails|not open|not visible|can't open)\\b"
+      ],
+      "System Performance & Hardware": [
+        "\\b(memory full|out of memory|insufficient memory|blue screen|bsod|device config|hardware issue|heating|overheat|video driver|graphics driver|gpu driver|performance issue|slow response|lagging|system freeze|cpu high|ram usage|disk full|low storage|disk io|iops|laptop performance|graphics initialization|performing|very slow|freezes|laptop hanging|hanging|freeze|stopped|not functioning|unable to use|graphics|printer|utilization|shuts down|hard disk)\\b"
+      ],
+      "PowerBi": [
+        "\\b(power ?bi|powerbi|power b i|visualization|dashboard|reporting|pbix|data model|power query|dataset error|report not loading|powerbi service|powerbi refresh failed)\\b"
+      ],
+      "File Access & Model": [
+        "\\b(file (corruption|access|issue|error|missing|locked|not found)|link model|model link|export|import|sync (fail(ure)?|error|issue)|save error|save failed|open model|model not loading|file locked|file not found|read[- ]?only file|file not accessible|file loading|template|family missing|external tool|model not found|ifc incompatibility|drawings|cloud sharing|models|model|schema|project link|linking|integration)\\b"
+      ],
+      "Software Requests": [
+        "\\b(trial version|plugin request|remove|uninstall|new software|software request|application request|install request|license request|request install|software install|non-standard software|environment plugin|toolkit setup|version request|rhino add-on|latest version|update|required|need|request)\\b"
+      ],
+      "Network & Connectivity": [
+        "\\b(zscaler|vpn|network (connectivity|issue|error|problem)|timeout|connection lost|connection error|proxy|proxy script|firewall|dns (issue|error)|latency|packet loss|network down|internet issue|wifi error|wired disconnect|vpn issue|internet speed|lan access|guest network|home|office|lan|connection|connecting|network)\\b"
+      ],
+      "Security & Vulnerabilities": [
+        "\\b(vulnerability|remote host|antivirus shutdown|antivirus (error|disabled)|defender|crowdstrike|mcafee|endpoint protection|soc|dlp|xdr|microsoft xdr|security breach|malware|phishing|unauthorized access|virus detected|threat found|intrusion|ransomware|buffer overflow|missing updates|c2 detection|isolated|vulnerable software|out-of-bounds write vulnerability|stack-based)\\b"
+      ],
+      "Authentication & Login": [
+        "\\b(login failed|sign[- ]?in|sign in failed|authentication error|password issue|invalid credentials|login problem|account locked|account disabled|sso error|two[- ]?factor|mfa failure|otp failed)\\b"
+      ],
+      "Email & Communication": [
+        "\\b(email (error|issue|problem)|outlook (error|not opening)|exchange error|mail not sending|mailbox full|smtp error|imap error|mapi error|email delivery failed|teams (error|not working)|skype for business)\\b"
+      ],
+      "Printing & Devices": [
+        "\\b(printer (error|issue|problem)|print failed|printer offline|scanner issue|device not detected|usb error|driver missing|printer jam|print spooler error)\\b"
+      ],
+      "Database & Storage": [
+        "\\b(database (error|issue|problem)|sql error|sql server|oracle error|db connection failed|query timeout|storage full|disk error|data loss|backup failed|restore failed|snapshot error)\\b"
+      ],
+      "Configuration & Settings": [
+        "\\b(configuration (error|issue)|settings wrong|preferences not saved|policy error|group policy|gpo issue|config mismatch|registry error|ini file|config corrupted)\\b"
+      ],
+      "Access & Permissions": [
+        "\\b(access denied|permission error|unauthorized|restricted access|rights issue|role missing|privilege error|file permission|folder permission|admin rights|computer name|account login|credentials)\\b"
+      ],
+      "Performance & Latency": [
+        "\\b(slow|lag|delay|latency|sluggish|response time|timeout|high cpu|high memory|resource contention|system hang)\\b"
+      ],
+      "Collaboration & Sharing": [
+        "\\b(shared drive|file sharing|collaboration issue|team access|permissions error|sharepoint (error|issue)|onedrive (error|sync)|google drive|dropbox|teams share|sync)\\b"
+      ],
+      "User Experience & UI": [
+        "\\b(ui issue|user interface|menu missing|toolbar error|layout problem|button not working|screen freeze|display issue|ui glitch|dialog not responding)\\b"
+      ],
+      "Data & Reporting": [
+        "\\b(report issue|data mismatch|analytics error|metrics wrong|dashboard not loading|report failed|data incorrect|report not generated|etl failure|data pipeline error)\\b"
+      ],
+      "Browser & Web Access": [
+        "\\b(browser (error|issue)|chrome (error|crash)|edge (error|crash)|firefox (error|crash)|webpage not loading|http error|http 404|http 500|ssl error|certificate (error|expired)|tls error)\\b"
+      ],
+      "Office Applications": [
+        "\\b(word (error|issue)|excel (error|issue)|powerpoint (error|issue)|office crash|office not opening|macro error|spreadsheet issue|outlook crash)\\b"
+      ],
+      "CAD/BIM Applications": [
+        "\\b(autocad|auto[- ]?cad|civil3d|civil 3d|navisworks|infraworks|3ds max|3dsmax|maya|cad error|bim issue|drawing not opening|dwg error)\\b"
+      ],
+      "Virtualization & Remote Access": [
+        "\\b(vmware|virtualbox|virtual machine|remote desktop|rdp error|citrix|vdi issue|hyper[- ]?v|remote access failed)\\b"
+      ],
+      "Mobile & Device Management": [
+        "\\b(mobile app error|intune|mdm|device enrollment|phone issue|tablet issue|ios error|android error|mobile device management)\\b"
+      ],
+      "Backup & Recovery": [
+        "\\b(backup failed|restore failed|recovery error|snapshot error|restore point|disaster recovery|backup job failed)\\b"
+      ],
+      "Integration & API": [
+        "\\b(api error|integration failed|webhook issue|service call failed|json error|xml error|soap error|rest api fail)\\b"
+      ],
+      "Scheduler & Jobs": [
+        "\\b(job failed|task scheduler|cron error|batch job|automation failed|script error|etl job failed|scheduled task failed)\\b"
+      ],
+      "Updates & Notifications": [
+        "\\b(notification not received|alert missing|update notification|system alert|popup error|email alert failed)\\b"
+      ],
+      "General Errors": [
+        "\\b(error|issue|problem|failed|not working|doesn't work|does not work|broken|bug|unknown error)\\b"
+      ],
+      "Miscellaneous": [
+        "\\b(test|dummy|sample|unknown|other|misc|general|n/a|notcategorized|not categorized)\\b"
+      ]
+    },
+    "description": {
+      "Installation & Update": [
+        "\\b(update failed|update error|patch failed|patch error|auto[- ]?install|installation (error|issue)|install failed|install error|version mismatch|update pop[- ]?up|upgrade|hotfix|setup failed|deployment issue|update pending|update required|update not applied)\\b"
+      ],
+      "License & Activation": [
+        "\\b(license expired|license issue|license not found|license invalid|subscription expired|viewer mode|flexnet (error|issue)|activation (fail(ed)?|error|issue)|serial key|product key|registration failed|activation code)\\b"
+      ],
+      "Cloud Access & ACC": [
+        "\\b(acc access|autodesk construction cloud|autodesk cloud|cloud (sync|issue|error|timeout|disconnected|unavailable)|bim360|bim 360|bim 360 error|cloud login|cloud authentication|cloud upload fail)\\b"
+      ],
+      "Plugin / Add-in / Tools": [
+        "\\b(plugin (install|error|issue|request)|add[- ]?in|addin|pyrevit|revizto|rhino inside|extension|toolset|third[- ]?party plugin|plugin missing|plugin failed|addin not loading|add-in error)\\b"
+      ],
+      "Application Errors & Crashes": [
+        "\\b(revit (not opening|does not open|won't open|closes|crash|crashes|fatal error|not launching|hangs|stops working)|application (error|crash|issue)|app (crash|error)|unexpected shutdown|program not responding|application freeze|software stopped|runtime error|fatal exception|dll error|stack trace)\\b"
+      ],
+      "System Performance & Hardware": [
+        "\\b(memory full|out of memory|insufficient memory|blue screen|bsod|device config|hardware issue|heating|overheat|video driver|graphics driver|gpu driver|performance issue|slow response|lagging|system freeze|cpu high|ram usage|disk full|low storage|disk io|iops)\\b"
+      ],
+      "PowerBi": [
+        "\\b(power ?bi|powerbi|power b i|visualization|dashboard|reporting|pbix|data model|power query|dataset error|report not loading|powerbi service|powerbi refresh failed)\\b"
+      ],
+      "File Access & Model": [
+        "\\b(file (corruption|access|issue|error|missing|locked|not found)|link model|model link|export|import|sync (fail(ure)?|error|issue)|save error|save failed|open model|model not loading|file locked|file not found|read[- ]?only file|file not accessible)\\b"
+      ],
+      "Software Requests": [
+        "\\b(trial version|plugin request|remove|uninstall|new software|software request|application request|install request|license request|request install)\\b"
+      ],
+      "Network & Connectivity": [
+        "\\b(zscaler|vpn|network (connectivity|issue|error|problem)|timeout|connection lost|connection error|proxy|proxy script|firewall|dns (issue|error)|latency|packet loss|network down|internet issue|wifi error|wired disconnect)\\b"
+      ],
+      "Security & Vulnerabilities": [
+        "\\b(vulnerability|remote host|antivirus shutdown|antivirus (error|disabled)|defender|crowdstrike|mcafee|endpoint protection|soc|dlp|xdr|microsoft xdr|security breach|malware|phishing|unauthorized access|virus detected|threat found|intrusion|ransomware)\\b"
+      ],
+      "Authentication & Login": [
+        "\\b(login failed|sign[- ]?in|sign in failed|authentication error|password issue|invalid credentials|login problem|account locked|account disabled|sso error|two[- ]?factor|mfa failure|otp failed)\\b"
+      ],
+      "Email & Communication": [
+        "\\b(email (error|issue|problem)|outlook (error|not opening)|exchange error|mail not sending|mailbox full|smtp error|imap error|mapi error|email delivery failed|teams (error|not working)|skype for business)\\b"
+      ],
+      "Printing & Devices": [
+        "\\b(printer (error|issue|problem)|print failed|printer offline|scanner issue|device not detected|usb error|driver missing|printer jam|print spooler error)\\b"
+      ],
+      "Database & Storage": [
+        "\\b(database (error|issue|problem)|sql error|sql server|oracle error|db connection failed|query timeout|storage full|disk error|data loss|backup failed|restore failed|snapshot error)\\b"
+      ],
+      "Configuration & Settings": [
+        "\\b(configuration (error|issue)|settings wrong|preferences not saved|policy error|group policy|gpo issue|config mismatch|registry error|ini file|config corrupted)\\b"
+      ],
+      "Access & Permissions": [
+        "\\b(access denied|permission error|unauthorized|restricted access|rights issue|role missing|privilege error|file permission|folder permission)\\b"
+      ],
+      "Performance & Latency": [
+        "\\b(slow|lag|delay|latency|sluggish|response time|timeout|high cpu|high memory|resource contention|system hang)\\b"
+      ],
+      "Collaboration & Sharing": [
+        "\\b(shared drive|file sharing|collaboration issue|team access|permissions error|sharepoint (error|issue)|onedrive (error|sync)|google drive|dropbox|teams share)\\b"
+      ],
+      "User Experience & UI": [
+        "\\b(ui issue|user interface|menu missing|toolbar error|layout problem|button not working|screen freeze|display issue|ui glitch|dialog not responding)\\b"
+      ],
+      "Data & Reporting": [
+        "\\b(report issue|data mismatch|analytics error|metrics wrong|dashboard not loading|report failed|data incorrect|report not generated|etl failure|data pipeline error)\\b"
+      ],
+      "Browser & Web Access": [
+        "\\b(browser (error|issue)|chrome (error|crash)|edge (error|crash)|firefox (error|crash)|webpage not loading|http error|http 404|http 500|ssl error|certificate (error|expired)|tls error)\\b"
+      ],
+      "Office Applications": [
+        "\\b(word (error|issue)|excel (error|issue)|powerpoint (error|issue)|office crash|office not opening|macro error|spreadsheet issue|outlook crash)\\b"
+      ],
+      "CAD/BIM Applications": [
+        "\\b(autocad|auto[- ]?cad|civil3d|civil 3d|navisworks|infraworks|3ds max|3dsmax|maya|cad error|bim issue|drawing not opening|dwg error)\\b"
+      ],
+      "Virtualization & Remote Access": [
+        "\\b(vmware|virtualbox|virtual machine|remote desktop|rdp error|citrix|vdi issue|hyper[- ]?v|remote access failed)\\b"
+      ],
+      "Mobile & Device Management": [
+        "\\b(mobile app error|intune|mdm|device enrollment|phone issue|tablet issue|ios error|android error|mobile device management)\\b"
+      ],
+      "Backup & Recovery": [
+        "\\b(backup failed|restore failed|recovery error|snapshot error|restore point|disaster recovery|backup job failed)\\b"
+      ],
+      "Integration & API": [
+        "\\b(api error|integration failed|webhook issue|service call failed|json error|xml error|soap error|rest api fail)\\b"
+      ],
+      "Scheduler & Jobs": [
+        "\\b(job failed|task scheduler|cron error|batch job|automation failed|script error|etl job failed|scheduled task failed)\\b"
+      ],
+      "Updates & Notifications": [
+        "\\b(notification not received|alert missing|update notification|system alert|popup error|email alert failed)\\b"
+      ],
+      "General Errors": [
+        "\\b(error|issue|problem|failed|not working|doesn't work|does not work|broken|bug|unknown error)\\b"
+      ],
+      "Miscellaneous": [
+        "\\b(test|dummy|sample|unknown|other|misc|general|n/a|notcategorized|not categorized)\\b"
+      ]
+    },
+    "close_notes": {
+      "Restart/Reset": [
+        "\\b(reset|restart|reboot|power cycle|shutdown and start|system reset|soft reset|hard reset|rebooted system)\\b"
+      ],
+      "Install/Reinstall": [
+        "\\b(reinstall|reinstalled|rollback|installing|fresh install|installation again|clean install|install anew|repackaged)\\b"
+      ],
+      "Replacement": [
+        "\\b(replace|replaced|change|profile|swap|new config|hardware replaced|component replaced|new device issued)\\b"
+      ],
+      "Update/Patch": [
+        "\\b(patch|patched|upgrade|upgraded|hotfix|update applied|update installed|update completed|patch deployed)\\b"
+      ],
+      "Outage/Failure": [
+        "\\b(downtime|failure|service down|system outage|outage resolved|failure fixed|service restored)\\b"
+      ],
+      "Performance Tuning": [
+        "\\b(scale|optimize|optimized|tune|tuned|performance improved|system tuned|performance fix)\\b"
+      ],
+      "VPN": [
+        "\\b(zscaler|vpn|vpn reset|vpn reconnect|vpn reconfigured|clear vpn|vpn credentials reset)\\b"
+      ],
+      "Sync Operation": [
+        "\\b(sync|resync|synchronization|resynchronization|sync fixed|sync restored|sync resumed)\\b"
+      ],
+      "Communication": [
+        "\\b(contacted|informed|resolved itself|user notified|communicated|user updated|user informed|notified user)\\b"
+      ],
+      "Documentation": [
+        "\\b(logged|documented|noted|recorded|ticket updated|case noted|documented steps|kb updated)\\b"
+      ],
+      "Escalation": [
+        "\\b(escalated|escalated to L2|sent to L2|sent to vendor|raised to support|escalated to management|forwarded to higher support|escalation initiated)\\b"
+      ],
+      "Monitoring": [
+        "\\b(monitored|watching|tracking|observed|kept under observation|system monitored|follow up monitoring|monitoring continued)\\b"
+      ],
+      "Workaround": [
+        "\\b(workaround applied|temporary fix|manual workaround|alternative solution|quick fix|stopgap)\\b"
+      ],
+      "Closure": [
+        "\\b(closed|resolved|completed|ticket closed|case closed|incident closed|issue closed|marked resolved)\\b"
+      ],
+      "Rollback": [
+        "\\b(rollback|rolled back|restore previous version|downgraded|reverted change)\\b"
+      ],
+      "Vendor Fix": [
+        "\\b(vendor fix|vendor patch|waiting for vendor|vendor resolution|vendor provided fix)\\b"
+      ],
+      "Permanent Resolution": [
+        "\\b(permanent fix|final resolution|issue resolved permanently|root cause fixed|rca completed)\\b"
+      ],
+      "User Action": [
+        "\\b(user resolved|user fixed|user confirmed|self resolved|user performed steps)\\b"
+      ]
+    },
+    "work_notes": {
+      "Communication & Follow-Up": [
+        "\\b(user contacted|awaiting response|escalated to|follow[- ]?up|called user|emailed user|waiting for reply|user updated|user informed|followed up|checked with user|left voicemail)\\b"
+      ],
+      "Investigation & Diagnosis": [
+        "\\b(debugged|debugging|replicated issue|root cause identified|drivers|troubleshoot(ed)?|troubleshooting|analysis done|investigated|diagnosed|issue reproduced|error traced|logs analyzed|log review)\\b"
+      ],
+      "Monitoring & Validation": [
+        "\\b(monitored|validated|checked logs|observed|watching system|tracking issue|system check|validation done|confirmed fix|tested resolution|smoke tested)\\b"
+      ],
+      "Escalation & Collaboration": [
+        "\\b(escalated to vendor|escalated to L2|collaborated with team|worked with support|engaged SME|consulted expert|contacted vendor|vendor engaged)\\b"
+      ],
+      "Resolution Actions": [
+        "\\b(applied fix|implemented solution|temporary workaround|permanent fix|resolved issue|patch applied|fix deployed|code change|config update)\\b"
+      ],
+      "Root Cause Analysis": [
+        "\\b(root cause analysis|rca|cause identified|incident analysis|problem determination|postmortem)\\b"
+      ],
+      "Testing & Verification": [
+        "\\b(testing done|verified|validation complete|fix tested|qa passed|confirmed resolution|user acceptance tested)\\b"
+      ],
+      "Knowledge Base Reference": [
+        "\\b(kb article|knowledge base|documentation referred|manual consulted|reference article|wiki updated)\\b"
+      ],
+      "Pending External": [
+        "\\b(waiting for vendor|awaiting external|third party pending|external dependency|awaiting supplier)\\b"
+      ],
+      "Monitoring Notes": [
+        "\\b(monitoring continued|observed over time|hourly checks|daily checks|monitoring scheduled)\\b"
+      ],
+      "Miscellaneous": [
+        "\\b(test|dummy|sample|other|misc|general|n/a|notcategorized|not categorized)\\b"
+      ]
+    }
+  },
+  "history": [
+    {
+      "timestamp": "2025-10-14T12:31:52.990510Z",
+      "note": "edit",
+      "templates": {
+        "Bug Report": [
+          "error",
+          "failure",
+          "issue"
+        ],
+        "Feature Request": [
+          "suggest",
+          "improve",
+          "add"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-10-14T14:23:57.166518Z",
+      "note": "edit",
+      "templates": {
+        "Installation & Update": [
+          "update failed|patch failed|auto-install|installation error|version mismatch|update pop-up|reinstallation required|failed deployment|setup error|connector issue|install|uninstall|update fails|requesting|upgrade|intune|latest version|updating|downloading|download|unable to download"
+        ],
+        "License & Activation": [
+          "license expired|viewer mode|flexnet error|license unavailable|activation failure|license manager error|no active subscription|fetch license|trial version|plugin license|License|License issue|access|login|license error|license issue|License|license|expired"
+        ],
+        "Cloud Access & ACC": [
+          "acc access|cloud model|cloud sync|bim360|autodesk docs|not a member|revit link missing|vpn connectivity|proxy script|cloud worksharing"
+        ],
+        "Plugin / Add-in / Tools": [
+          "plugin install|add-in|pyrevit|prosheet|toolkit manager|stabicad|rhino inside|tekla|diroots|rtv tools|axis plugin|rhino plug|ProjectWise|Revizto|Bluebeam|Synchro|addin|MM-MIC|Rhino|RTVtools|GRAITEC|add in"
+        ],
+        "Authentication & Access": [
+          "admin rights|sign in|single sign-on|computer name|account login|credentials"
+        ],
+        "Application Errors & Crashes": [
+          "revit not opening|revit closes|revit shuts|revitworker|fatal error|database problem|licensing service|not responding|crashing|shutting down|Laptop hanging|crashed|not working|cannot load|not launching|automatically closed|shut down automatically|crashes|error|Graphics|Graphic|system failure|crash|opening|failed|fails|not open|not visible|cant open"
+        ],
+        "System Performance & Hardware": [
+          "laptop performance|memory full|blue screen|device config|heating|freezing|video driver|graphics initialization|performing|very slow|memory|freezes|performance|not loading|laptop hanging|hanging|freeze|stopped|not launching|unable to open|not functioning|unable to use|unable to open|graphics|laptop multiple issues|lagging|printer|utilization|shuts down|hard disk"
+        ],
+        "File Access & Model": [
+          "file corruption|link model|export|import|file loading|template|family missing|external tool|model not found|sync failure|ifc incompatibility|drawings|cloud sharing|models|model|cloud|schema|project link|linking|integraiton"
+        ],
+        "Software Requests": [
+          "software install|plugin request|non-standard software|trial version|environment plugin|toolkit setup|version request|rhino add-on|latest version|update|requesting|required|need|remove|request|trial"
+        ],
+        "Security & Vulnerabilities": [
+          "buffer overflow|vulnerability|remote host|missing updates|antivirus shutdown|c2 detection|isolated|an application installed on the remote Windows host is affected by|vulnerability|out-of-bounds write vulnerability|stack-based|out-of-bounds|vulnerable|vulnerable software"
+        ],
+        "Network & Connectivity": [
+          "vpn issue|internet speed|lan access|guest network|timeout|zscaler|network connectivity|vpn|VPN|home|office|Lan|lan|connection|connecting|network"
+        ]
+      }
+    },
+    {
+      "timestamp": "2025-10-14T15:45:32.141395Z",
+      "note": "revert to 0",
+      "templates": {
+        "short_description": {},
+        "description": {},
+        "close_notes": {},
+        "work_notes": {}
+      }
+    },
+    {
+      "timestamp": "2025-10-14T15:49:40.983587Z",
+      "note": "edit",
+      "templates": {
+        "short_description": {
+          "Installation & Update": [
+            "update failed",
+            "patch failed",
+            "auto-install",
+            "installation error",
+            "version mismatch",
+            "update pop-up"
+          ],
+          "License & Activation": [
+            "license expired",
+            "viewer mode",
+            "flexnet error",
+            "activation failure"
+          ],
+          "Cloud Access & ACC": [
+            "acc access",
+            "cloud sync",
+            "bim360",
+            "vpn connectivity",
+            "proxy script"
+          ],
+          "Plugin / Add-in / Tools": [
+            "plugin install",
+            "add-in",
+            "pyrevit",
+            "revizto",
+            "rhino inside"
+          ],
+          "Application Errors & Crashes": [
+            "revit not opening",
+            "revit closes",
+            "fatal error",
+            "not launching",
+            "error"
+          ],
+          "System Performance & Hardware": [
+            "memory full",
+            "blue screen",
+            "device config",
+            "heating",
+            "video driver"
+          ],
+          "File Access & Model": [
+            "file corruption",
+            "link model",
+            "export",
+            "sync failure"
+          ],
+          "Software Requests": [
+            "trial version",
+            "plugin request",
+            "remove"
+          ],
+          "Network & Connectivity": [
+            "zscaler",
+            "vpn",
+            "network connectivity",
+            "timeout"
+          ],
+          "Security & Vulnerabilities": [
+            "vulnerability",
+            "remote host",
+            "antivirus shutdown"
+          ]
+        },
+        "description": {
+          "Installation & Update": [
+            "update failed",
+            "patch failed",
+            "auto-install",
+            "installation error",
+            "version mismatch",
+            "update pop-up"
+          ],
+          "License & Activation": [
+            "license expired",
+            "viewer mode",
+            "flexnet error",
+            "activation failure"
+          ],
+          "Cloud Access & ACC": [
+            "acc access",
+            "cloud sync",
+            "bim360",
+            "vpn connectivity",
+            "proxy script"
+          ],
+          "Plugin / Add-in / Tools": [
+            "plugin install",
+            "add-in",
+            "pyrevit",
+            "revizto",
+            "rhino inside"
+          ],
+          "Application Errors & Crashes": [
+            "revit not opening",
+            "revit closes",
+            "fatal error",
+            "not launching",
+            "error"
+          ],
+          "System Performance & Hardware": [
+            "memory full",
+            "blue screen",
+            "device config",
+            "heating",
+            "video driver"
+          ],
+          "File Access & Model": [
+            "file corruption",
+            "link model",
+            "export",
+            "sync failure"
+          ],
+          "Software Requests": [
+            "trial version",
+            "plugin request",
+            "remove"
+          ],
+          "Network & Connectivity": [
+            "zscaler",
+            "vpn",
+            "network connectivity",
+            "timeout"
+          ],
+          "Security & Vulnerabilities": [
+            "vulnerability",
+            "remote host",
+            "antivirus shutdown"
+          ]
+        },
+        "close_notes": {
+          "Restart/Reset": [
+            "reset",
+            "restart",
+            "reboot"
+          ],
+          "Install/Reinstall": [
+            "reinstall",
+            "rollback",
+            "installing"
+          ],
+          "Replacement": [
+            "replace",
+            "change",
+            "profile"
+          ],
+          "Update/Patch": [
+            "patch",
+            "upgrade",
+            "hotfix"
+          ],
+          "Outage/Failure": [
+            "downtime",
+            "failure"
+          ],
+          "Performance Tuning": [
+            "scale",
+            "optimize",
+            "tune"
+          ],
+          "VPN": [
+            "zscaler",
+            "vpn",
+            "clear"
+          ],
+          "Sync Operation": [
+            "sync",
+            "resync"
+          ],
+          "Communication": [
+            "contacted",
+            "informed",
+            "resolved itself"
+          ],
+          "Documentation": [
+            "logged",
+            "documented",
+            "noted"
+          ]
+        },
+        "work_notes": {
+          "Communication & Follow-Up": [
+            "user contacted",
+            "awaiting response",
+            "escalated to",
+            "follow[- ]up"
+          ],
+          "Investigation & Diagnosis": [
+            "debugged",
+            "replicated issue",
+            "root cause identified"
+          ]
+        }
+      }
+    },
+    {
+      "timestamp": "2025-10-15T09:03:34.474074Z",
+      "note": "edit",
+      "templates": {
+        "short_description": {
+          "Installation & Update": [
+            "update failed",
+            "patch failed",
+            "auto-install",
+            "installation error",
+            "version mismatch",
+            "update pop-up"
+          ],
+          "License & Activation": [
+            "license expired",
+            "viewer mode",
+            "flexnet error",
+            "activation failure"
+          ],
+          "Cloud Access & ACC": [
+            "acc access",
+            "cloud sync",
+            "bim360",
+            "vpn connectivity",
+            "proxy script"
+          ],
+          "Plugin / Add-in / Tools": [
+            "plugin install",
+            "add-in",
+            "pyrevit",
+            "revizto",
+            "rhino inside"
+          ],
+          "Application Errors & Crashes": [
+            "revit not opening",
+            "revit closes",
+            "fatal error",
+            "not launching",
+            "error"
+          ],
+          "System Performance & Hardware": [
+            "memory full",
+            "blue screen",
+            "device config",
+            "heating",
+            "video driver"
+          ],
+          "File Access & Model": [
+            "file corruption",
+            "link model",
+            "export",
+            "sync failure"
+          ],
+          "Software Requests": [
+            "trial version",
+            "plugin request",
+            "remove"
+          ],
+          "Network & Connectivity": [
+            "zscaler",
+            "vpn",
+            "network connectivity",
+            "timeout"
+          ],
+          "Security & Vulnerabilities": [
+            "vulnerability",
+            "remote host",
+            "antivirus shutdown"
+          ]
+        },
+        "description": {
+          "Installation & Update": [
+            "update failed",
+            "patch failed",
+            "auto-install",
+            "installation error",
+            "version mismatch",
+            "update pop-up"
+          ],
+          "License & Activation": [
+            "license expired",
+            "viewer mode",
+            "flexnet error",
+            "activation failure"
+          ],
+          "Cloud Access & ACC": [
+            "acc access",
+            "cloud sync",
+            "bim360",
+            "vpn connectivity",
+            "proxy script"
+          ],
+          "Plugin / Add-in / Tools": [
+            "plugin install",
+            "add-in",
+            "pyrevit",
+            "revizto",
+            "rhino inside"
+          ],
+          "Application Errors & Crashes": [
+            "revit not opening",
+            "revit closes",
+            "fatal error",
+            "not launching",
+            "error"
+          ],
+          "System Performance & Hardware": [
+            "memory full",
+            "blue screen",
+            "device config",
+            "heating",
+            "video driver"
+          ],
+          "File Access & Model": [
+            "file corruption",
+            "link model",
+            "export",
+            "sync failure"
+          ],
+          "Software Requests": [
+            "trial version",
+            "plugin request",
+            "remove"
+          ],
+          "Network & Connectivity": [
+            "zscaler",
+            "vpn",
+            "network connectivity",
+            "timeout"
+          ],
+          "Security & Vulnerabilities": [
+            "vulnerability",
+            "remote host",
+            "antivirus shutdown"
+          ]
+        },
+        "close_notes": {
+          "Restart/Reset": [
+            "reset",
+            "restart",
+            "reboot"
+          ],
+          "Install/Reinstall": [
+            "reinstall",
+            "rollback",
+            "installing"
+          ],
+          "Replacement": [
+            "replace",
+            "change",
+            "profile"
+          ],
+          "Update/Patch": [
+            "patch",
+            "upgrade",
+            "hotfix"
+          ],
+          "Outage/Failure": [
+            "downtime",
+            "failure"
+          ],
+          "Performance Tuning": [
+            "scale",
+            "optimize",
+            "tune"
+          ],
+          "VPN": [
+            "zscaler",
+            "vpn",
+            "clear"
+          ],
+          "Sync Operation": [
+            "sync",
+            "resync"
+          ],
+          "Communication": [
+            "contacted",
+            "informed",
+            "resolved itself"
+          ],
+          "Documentation": [
+            "logged",
+            "documented",
+            "noted"
+          ]
+        },
+        "work_notes": {
+          "Communication & Follow-Up": [
+            "user contacted",
+            "awaiting response",
+            "escalated to",
+            "follow[- ]up"
+          ],
+          "Investigation & Diagnosis": [
+            "debugged",
+            "replicated issue",
+            "root cause identified",
+            "drivers"
+          ]
+        }
+      }
+    },
+    {
+      "timestamp": "2025-10-15T12:57:07.732626Z",
+      "note": "edit",
+      "templates": {
+        "short_description": {
+          "Installation & Update": [
+            "update failed",
+            "patch failed",
+            "auto-install",
+            "installation error",
+            "version mismatch",
+            "update pop-up"
+          ],
+          "License & Activation": [
+            "license expired",
+            "viewer mode",
+            "flexnet error",
+            "activation failure"
+          ],
+          "Cloud Access & ACC": [
+            "acc access",
+            "cloud sync",
+            "bim360",
+            "vpn connectivity",
+            "proxy script"
+          ],
+          "Plugin / Add-in / Tools": [
+            "plugin install",
+            "add-in",
+            "pyrevit",
+            "revizto",
+            "rhino inside"
+          ],
+          "Application Errors & Crashes": [
+            "revit not opening",
+            "revit closes",
+            "fatal error",
+            "not launching",
+            "error"
+          ],
+          "System Performance & Hardware": [
+            "memory full",
+            "blue screen",
+            "device config",
+            "heating",
+            "video driver"
+          ],
+          "File Access & Model": [
+            "file corruption",
+            "link model",
+            "export",
+            "sync failure"
+          ],
+          "Software Requests": [
+            "trial version",
+            "plugin request",
+            "remove"
+          ],
+          "Network & Connectivity": [
+            "zscaler",
+            "vpn",
+            "network connectivity",
+            "timeout"
+          ],
+          "Security & Vulnerabilities": [
+            "vulnerability",
+            "remote host",
+            "antivirus shutdown"
+          ]
+        },
+        "description": {
+          "Installation & Update": [
+            "update failed",
+            "patch failed",
+            "auto-install",
+            "installation error",
+            "version mismatch",
+            "update pop-up"
+          ],
+          "License & Activation": [
+            "license expired",
+            "viewer mode",
+            "flexnet error",
+            "activation failure"
+          ],
+          "Cloud Access & ACC": [
+            "acc access",
+            "cloud sync",
+            "bim360",
+            "vpn connectivity",
+            "proxy script"
+          ],
+          "Plugin / Add-in / Tools": [
+            "plugin install",
+            "add-in",
+            "pyrevit",
+            "revizto",
+            "rhino inside"
+          ],
+          "Application Errors & Crashes": [
+            "revit not opening",
+            "revit closes",
+            "fatal error",
+            "not launching",
+            "error"
+          ],
+          "System Performance & Hardware": [
+            "memory full",
+            "blue screen",
+            "device config",
+            "heating",
+            "video driver"
+          ],
+          "File Access & Model": [
+            "file corruption",
+            "link model",
+            "export",
+            "sync failure"
+          ],
+          "Software Requests": [
+            "trial version",
+            "plugin request",
+            "remove"
+          ],
+          "Network & Connectivity": [
+            "zscaler",
+            "vpn",
+            "network connectivity",
+            "timeout"
+          ],
+          "Security & Vulnerabilities": [
+            "vulnerability",
+            "remote host",
+            "antivirus shutdown",
+            "Microsoft XDR"
+          ]
+        },
+        "close_notes": {
+          "Restart/Reset": [
+            "reset",
+            "restart",
+            "reboot"
+          ],
+          "Install/Reinstall": [
+            "reinstall",
+            "rollback",
+            "installing"
+          ],
+          "Replacement": [
+            "replace",
+            "change",
+            "profile"
+          ],
+          "Update/Patch": [
+            "patch",
+            "upgrade",
+            "hotfix"
+          ],
+          "Outage/Failure": [
+            "downtime",
+            "failure"
+          ],
+          "Performance Tuning": [
+            "scale",
+            "optimize",
+            "tune"
+          ],
+          "VPN": [
+            "zscaler",
+            "vpn",
+            "clear"
+          ],
+          "Sync Operation": [
+            "sync",
+            "resync"
+          ],
+          "Communication": [
+            "contacted",
+            "informed",
+            "resolved itself"
+          ],
+          "Documentation": [
+            "logged",
+            "documented",
+            "noted"
+          ]
+        },
+        "work_notes": {
+          "Communication & Follow-Up": [
+            "user contacted",
+            "awaiting response",
+            "escalated to",
+            "follow[- ]up"
+          ],
+          "Investigation & Diagnosis": [
+            "debugged",
+            "replicated issue",
+            "root cause identified",
+            "drivers"
+          ]
+        }
+      }
+    },
+    {
+      "timestamp": "2025-10-15T12:59:51.029807Z",
+      "note": "edit",
+      "templates": {
+        "short_description": {
+          "Installation & Update": [
+            "update failed",
+            "patch failed",
+            "auto-install",
+            "installation error",
+            "version mismatch",
+            "update pop-up"
+          ],
+          "License & Activation": [
+            "license expired",
+            "viewer mode",
+            "flexnet error",
+            "activation failure"
+          ],
+          "Cloud Access & ACC": [
+            "acc access",
+            "cloud sync",
+            "bim360",
+            "vpn connectivity",
+            "proxy script"
+          ],
+          "Plugin / Add-in / Tools": [
+            "plugin install",
+            "add-in",
+            "pyrevit",
+            "revizto",
+            "rhino inside"
+          ],
+          "Application Errors & Crashes": [
+            "revit not opening",
+            "revit closes",
+            "fatal error",
+            "not launching",
+            "error"
+          ],
+          "System Performance & Hardware": [
+            "memory full",
+            "blue screen",
+            "device config",
+            "heating",
+            "video driver"
+          ],
+          "File Access & Model": [
+            "file corruption",
+            "link model",
+            "export",
+            "sync failure"
+          ],
+          "Software Requests": [
+            "trial version",
+            "plugin request",
+            "remove"
+          ],
+          "Network & Connectivity": [
+            "zscaler",
+            "vpn",
+            "network connectivity",
+            "timeout"
+          ],
+          "Security & Vulnerabilities": [
+            "vulnerability",
+            "remote host",
+            "antivirus shutdown",
+            "SOC",
+            "DLP"
+          ]
+        },
+        "description": {
+          "Installation & Update": [
+            "update failed",
+            "patch failed",
+            "auto-install",
+            "installation error",
+            "version mismatch",
+            "update pop-up"
+          ],
+          "License & Activation": [
+            "license expired",
+            "viewer mode",
+            "flexnet error",
+            "activation failure"
+          ],
+          "Cloud Access & ACC": [
+            "acc access",
+            "cloud sync",
+            "bim360",
+            "vpn connectivity",
+            "proxy script"
+          ],
+          "Plugin / Add-in / Tools": [
+            "plugin install",
+            "add-in",
+            "pyrevit",
+            "revizto",
+            "rhino inside"
+          ],
+          "Application Errors & Crashes": [
+            "revit not opening",
+            "revit closes",
+            "fatal error",
+            "not launching",
+            "error"
+          ],
+          "System Performance & Hardware": [
+            "memory full",
+            "blue screen",
+            "device config",
+            "heating",
+            "video driver"
+          ],
+          "File Access & Model": [
+            "file corruption",
+            "link model",
+            "export",
+            "sync failure"
+          ],
+          "Software Requests": [
+            "trial version",
+            "plugin request",
+            "remove"
+          ],
+          "Network & Connectivity": [
+            "zscaler",
+            "vpn",
+            "network connectivity",
+            "timeout"
+          ],
+          "Security & Vulnerabilities": [
+            "vulnerability",
+            "remote host",
+            "antivirus shutdown",
+            "Microsoft XDR"
+          ]
+        },
+        "close_notes": {
+          "Restart/Reset": [
+            "reset",
+            "restart",
+            "reboot"
+          ],
+          "Install/Reinstall": [
+            "reinstall",
+            "rollback",
+            "installing"
+          ],
+          "Replacement": [
+            "replace",
+            "change",
+            "profile"
+          ],
+          "Update/Patch": [
+            "patch",
+            "upgrade",
+            "hotfix"
+          ],
+          "Outage/Failure": [
+            "downtime",
+            "failure"
+          ],
+          "Performance Tuning": [
+            "scale",
+            "optimize",
+            "tune"
+          ],
+          "VPN": [
+            "zscaler",
+            "vpn",
+            "clear"
+          ],
+          "Sync Operation": [
+            "sync",
+            "resync"
+          ],
+          "Communication": [
+            "contacted",
+            "informed",
+            "resolved itself"
+          ],
+          "Documentation": [
+            "logged",
+            "documented",
+            "noted"
+          ]
+        },
+        "work_notes": {
+          "Communication & Follow-Up": [
+            "user contacted",
+            "awaiting response",
+            "escalated to",
+            "follow[- ]up"
+          ],
+          "Investigation & Diagnosis": [
+            "debugged",
+            "replicated issue",
+            "root cause identified",
+            "drivers"
+          ]
+        }
+      }
+    },
+    {
+      "timestamp": "2025-10-21T14:18:03.375844Z",
+      "note": "edit",
+      "templates": {
+        "short_description": {
+          "Installation & Update": [
+            "update failed",
+            "patch failed",
+            "auto-install",
+            "installation error",
+            "version mismatch",
+            "update pop-up"
+          ],
+          "License & Activation": [
+            "license expired",
+            "viewer mode",
+            "flexnet error",
+            "activation failure"
+          ],
+          "Cloud Access & ACC": [
+            "acc access",
+            "cloud sync",
+            "bim360",
+            "vpn connectivity",
+            "proxy script"
+          ],
+          "Plugin / Add-in / Tools": [
+            "plugin install",
+            "add-in",
+            "pyrevit",
+            "revizto",
+            "rhino inside"
+          ],
+          "Application Errors & Crashes": [
+            "revit not opening",
+            "revit closes",
+            "fatal error",
+            "not launching",
+            "error"
+          ],
+          "System Performance & Hardware": [
+            "memory full",
+            "blue screen",
+            "device config",
+            "heating",
+            "video driver"
+          ],
+          "PowerBi": [
+            "power bi",
+            "powerbi",
+            "power b i",
+            "visualization"
+          ],
+          "File Access & Model": [
+            "file corruption",
+            "link model",
+            "export",
+            "sync failure"
+          ],
+          "Software Requests": [
+            "trial version",
+            "plugin request",
+            "remove"
+          ],
+          "Network & Connectivity": [
+            "zscaler",
+            "vpn",
+            "network connectivity",
+            "timeout"
+          ],
+          "Security & Vulnerabilities": [
+            "vulnerability",
+            "remote host",
+            "antivirus shutdown",
+            "SOC",
+            "DLP"
+          ]
+        },
+        "description": {
+          "Installation & Update": [
+            "update failed",
+            "patch failed",
+            "auto-install",
+            "installation error",
+            "version mismatch",
+            "update pop-up"
+          ],
+          "License & Activation": [
+            "license expired",
+            "viewer mode",
+            "flexnet error",
+            "activation failure"
+          ],
+          "PowerBi": [
+            "power bi",
+            "powerbi",
+            "power b i",
+            "visualization"
+          ],
+          "Cloud Access & ACC": [
+            "acc access",
+            "cloud sync",
+            "bim360",
+            "vpn connectivity",
+            "proxy script"
+          ],
+          "Plugin / Add-in / Tools": [
+            "plugin install",
+            "add-in",
+            "pyrevit",
+            "revizto",
+            "rhino inside"
+          ],
+          "Application Errors & Crashes": [
+            "revit not opening",
+            "revit closes",
+            "fatal error",
+            "not launching",
+            "error"
+          ],
+          "System Performance & Hardware": [
+            "memory full",
+            "blue screen",
+            "device config",
+            "heating",
+            "video driver"
+          ],
+          "File Access & Model": [
+            "file corruption",
+            "link model",
+            "export",
+            "sync failure"
+          ],
+          "Software Requests": [
+            "trial version",
+            "plugin request",
+            "remove"
+          ],
+          "Network & Connectivity": [
+            "zscaler",
+            "vpn",
+            "network connectivity",
+            "timeout"
+          ],
+          "Security & Vulnerabilities": [
+            "vulnerability",
+            "remote host",
+            "antivirus shutdown",
+            "Microsoft XDR"
+          ]
+        },
+        "close_notes": {
+          "Restart/Reset": [
+            "reset",
+            "restart",
+            "reboot"
+          ],
+          "Install/Reinstall": [
+            "reinstall",
+            "rollback",
+            "installing"
+          ],
+          "Replacement": [
+            "replace",
+            "change",
+            "profile"
+          ],
+          "Update/Patch": [
+            "patch",
+            "upgrade",
+            "hotfix"
+          ],
+          "Outage/Failure": [
+            "downtime",
+            "failure"
+          ],
+          "Performance Tuning": [
+            "scale",
+            "optimize",
+            "tune"
+          ],
+          "VPN": [
+            "zscaler",
+            "vpn",
+            "clear"
+          ],
+          "Sync Operation": [
+            "sync",
+            "resync"
+          ],
+          "Communication": [
+            "contacted",
+            "informed",
+            "resolved itself"
+          ],
+          "Documentation": [
+            "logged",
+            "documented",
+            "noted"
+          ]
+        },
+        "work_notes": {
+          "Communication & Follow-Up": [
+            "user contacted",
+            "awaiting response",
+            "escalated to",
+            "follow[- ]up"
+          ],
+          "Investigation & Diagnosis": [
+            "debugged",
+            "replicated issue",
+            "root cause identified",
+            "drivers"
+          ]
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-17T11:39:12.819364Z",
+      "note": "edit",
+      "templates": {
+        "short_description": {
+          "Installation & Update": [
+            "\\b(update failed|update error|patch failed|patch error|auto[- ]?install|installation (error|issue)|install failed|version mismatch|update pop[- ]?up|upgrade|hotfix|setup failed|deployment issue)\\b"
+          ],
+          "License & Activation": [
+            "\\b(license expired|license issue|viewer mode|flexnet (error|issue)|activation (fail(ed)?|error|issue)|serial key|product key|registration failed)\\b"
+          ],
+          "Cloud Access & ACC": [
+            "\\b(acc access|cloud (sync|issue|error)|bim360|autodesk construction cloud|vpn (connectivity|issue|error)|proxy script|proxy error|cloud login|cloud authentication)\\b"
+          ],
+          "Plugin / Add-in / Tools": [
+            "\\b(plugin (install|error|issue|request)|add[- ]?in|addin|pyrevit|revizto|rhino inside|extension|toolset|third[- ]?party plugin)\\b"
+          ],
+          "Application Errors & Crashes": [
+            "\\b(revit (not opening|closes|crash|fatal error|not launching|hangs|stops working)|application (error|crash|issue)|app (crash|error)|unexpected shutdown|program not responding)\\b"
+          ],
+          "System Performance & Hardware": [
+            "\\b(memory full|out of memory|blue screen|bsod|device config|hardware issue|heating|overheat|video driver|graphics driver|performance issue|slow response|lagging|system freeze)\\b"
+          ],
+          "PowerBi": [
+            "\\b(power ?bi|powerbi|power b i|visualization|dashboard|reporting|pbix|data model|power query)\\b"
+          ],
+          "File Access & Model": [
+            "\\b(file (corruption|access|issue|error|missing)|link model|model link|export|sync (fail(ure)?|error|issue)|save error|save failed|open model|model not loading)\\b"
+          ],
+          "Software Requests": [
+            "\\b(trial version|plugin request|remove|uninstall|new software|software request|application request)\\b"
+          ],
+          "Network & Connectivity": [
+            "\\b(zscaler|vpn|network (connectivity|issue|error|problem)|timeout|connection lost|connection error|proxy|firewall)\\b"
+          ],
+          "Security & Vulnerabilities": [
+            "\\b(vulnerability|remote host|antivirus shutdown|SOC|DLP|XDR|Microsoft XDR|security breach|malware|phishing|unauthorized access)\\b"
+          ]
+        },
+        "description": {
+          "Installation & Update": [
+            "\\b(update failed|update error|patch failed|patch error|auto[- ]?install|installation (error|issue)|install failed|version mismatch|update pop[- ]?up|upgrade|hotfix|setup failed|deployment issue)\\b"
+          ],
+          "License & Activation": [
+            "\\b(license expired|license issue|viewer mode|flexnet (error|issue)|activation (fail(ed)?|error|issue)|serial key|product key|registration failed)\\b"
+          ],
+          "PowerBi": [
+            "\\b(power ?bi|powerbi|power b i|visualization|dashboard|reporting|pbix|data model|power query)\\b"
+          ],
+          "Cloud Access & ACC": [
+            "\\b(acc access|cloud (sync|issue|error)|bim360|autodesk construction cloud|vpn (connectivity|issue|error)|proxy script|proxy error|cloud login|cloud authentication)\\b"
+          ],
+          "Plugin / Add-in / Tools": [
+            "\\b(plugin (install|error|issue|request)|add[- ]?in|addin|pyrevit|revizto|rhino inside|extension|toolset|third[- ]?party plugin)\\b"
+          ],
+          "Application Errors & Crashes": [
+            "\\b(revit (not opening|closes|crash|fatal error|not launching|hangs|stops working)|application (error|crash|issue)|app (crash|error)|unexpected shutdown|program not responding)\\b"
+          ],
+          "System Performance & Hardware": [
+            "\\b(memory full|out of memory|blue screen|bsod|device config|hardware issue|heating|overheat|video driver|graphics driver|performance issue|slow response|lagging|system freeze)\\b"
+          ],
+          "File Access & Model": [
+            "\\b(file (corruption|access|issue|error|missing)|link model|model link|export|sync (fail(ure)?|error|issue)|save error|save failed|open model|model not loading)\\b"
+          ],
+          "Software Requests": [
+            "\\b(trial version|plugin request|remove|uninstall|new software|software request|application request)\\b"
+          ],
+          "Network & Connectivity": [
+            "\\b(zscaler|vpn|network (connectivity|issue|error|problem)|timeout|connection lost|connection error|proxy|firewall)\\b"
+          ],
+          "Security & Vulnerabilities": [
+            "\\b(vulnerability|remote host|antivirus shutdown|Microsoft XDR|SOC|DLP|security breach|malware|phishing|unauthorized access)\\b"
+          ]
+        },
+        "close_notes": {
+          "Restart/Reset": [
+            "\\b(reset|restart|reboot|power cycle|shutdown and start)\\b"
+          ],
+          "Install/Reinstall": [
+            "\\b(reinstall|rollback|installing|fresh install|installation again)\\b"
+          ],
+          "Replacement": [
+            "\\b(replace|change|profile|swap|new config)\\b"
+          ],
+          "Update/Patch": [
+            "\\b(patch|upgrade|hotfix|update applied|update installed)\\b"
+          ],
+          "Outage/Failure": [
+            "\\b(downtime|failure|service down|system outage)\\b"
+          ],
+          "Performance Tuning": [
+            "\\b(scale|optimize|tune|performance improved|system tuned)\\b"
+          ],
+          "VPN": [
+            "\\b(zscaler|vpn|clear|vpn reset|vpn reconnect)\\b"
+          ],
+          "Sync Operation": [
+            "\\b(sync|resync|synchronization|resynchronization)\\b"
+          ],
+          "Communication": [
+            "\\b(contacted|informed|resolved itself|user notified|communicated)\\b"
+          ],
+          "Documentation": [
+            "\\b(logged|documented|noted|recorded|ticket updated)\\b"
+          ]
+        },
+        "work_notes": {
+          "Communication & Follow-Up": [
+            "\\b(user contacted|awaiting response|escalated to|follow[- ]?up|called user|emailed user|waiting for reply)\\b"
+          ],
+          "Investigation & Diagnosis": [
+            "\\b(debugged|replicated issue|root cause identified|drivers|troubleshoot(ed)?|analysis done|investigated|diagnosed)\\b"
+          ]
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-17T11:52:19.523355Z",
+      "note": "edit",
+      "templates": {
+        "short_description": {
+          "Installation & Update": [
+            "\\b(update failed|update error|patch failed|patch error|auto[- ]?install|installation (error|issue)|install failed|version mismatch|update pop[- ]?up|upgrade|hotfix|setup failed|deployment issue|update pending|update required|update not applied)\\b"
+          ],
+          "License & Activation": [
+            "\\b(license expired|license issue|viewer mode|flexnet (error|issue)|activation (fail(ed)?|error|issue)|serial key|product key|registration failed|license not found|license invalid|subscription expired)\\b"
+          ],
+          "Cloud Access & ACC": [
+            "\\b(acc access|cloud (sync|issue|error)|bim360|autodesk construction cloud|vpn (connectivity|issue|error)|proxy script|proxy error|cloud login|cloud authentication|cloud unavailable|cloud timeout|cloud disconnected)\\b"
+          ],
+          "Plugin / Add-in / Tools": [
+            "\\b(plugin (install|error|issue|request)|add[- ]?in|addin|pyrevit|revizto|rhino inside|extension|toolset|third[- ]?party plugin|plugin missing|plugin failed|addin not loading)\\b"
+          ],
+          "Application Errors & Crashes": [
+            "\\b(revit (not opening|closes|crash|fatal error|not launching|hangs|stops working)|application (error|crash|issue)|app (crash|error)|unexpected shutdown|program not responding|application freeze|software stopped|runtime error)\\b"
+          ],
+          "System Performance & Hardware": [
+            "\\b(memory full|out of memory|blue screen|bsod|device config|hardware issue|heating|overheat|video driver|graphics driver|performance issue|slow response|lagging|system freeze|cpu high|ram usage|disk full|low storage)\\b"
+          ],
+          "PowerBi": [
+            "\\b(power ?bi|powerbi|power b i|visualization|dashboard|reporting|pbix|data model|power query|dataset error|report not loading|powerbi service)\\b"
+          ],
+          "File Access & Model": [
+            "\\b(file (corruption|access|issue|error|missing)|link model|model link|export|sync (fail(ure)?|error|issue)|save error|save failed|open model|model not loading|file locked|file not found|read-only file)\\b"
+          ],
+          "Software Requests": [
+            "\\b(trial version|plugin request|remove|uninstall|new software|software request|application request|install request|license request)\\b"
+          ],
+          "Network & Connectivity": [
+            "\\b(zscaler|vpn|network (connectivity|issue|error|problem)|timeout|connection lost|connection error|proxy|firewall|dns issue|latency|packet loss|network down)\\b"
+          ],
+          "Security & Vulnerabilities": [
+            "\\b(vulnerability|remote host|antivirus shutdown|SOC|DLP|XDR|Microsoft XDR|security breach|malware|phishing|unauthorized access|virus detected|threat found|intrusion)\\b"
+          ],
+          "User Experience & UI": [
+            "\\b(ui issue|user interface|menu missing|toolbar error|layout problem|button not working|screen freeze|display issue|ui glitch)\\b"
+          ],
+          "Data & Reporting": [
+            "\\b(report issue|data mismatch|analytics error|metrics wrong|dashboard not loading|report failed|data incorrect|report not generated)\\b"
+          ]
+        },
+        "description": {
+          "Installation & Update": [
+            "\\b(update failed|update error|patch failed|patch error|auto[- ]?install|installation (error|issue)|install failed|version mismatch|update pop[- ]?up|upgrade|hotfix|setup failed|deployment issue|update pending|update required|update not applied)\\b"
+          ],
+          "License & Activation": [
+            "\\b(license expired|license issue|viewer mode|flexnet (error|issue)|activation (fail(ed)?|error|issue)|serial key|product key|registration failed|license not found|license invalid|subscription expired)\\b"
+          ],
+          "PowerBi": [
+            "\\b(power ?bi|powerbi|power b i|visualization|dashboard|reporting|pbix|data model|power query|dataset error|report not loading|powerbi service)\\b"
+          ],
+          "Cloud Access & ACC": [
+            "\\b(acc access|cloud (sync|issue|error)|bim360|autodesk construction cloud|vpn (connectivity|issue|error)|proxy script|proxy error|cloud login|cloud authentication|cloud unavailable|cloud timeout|cloud disconnected)\\b"
+          ],
+          "Plugin / Add-in / Tools": [
+            "\\b(plugin (install|error|issue|request)|add[- ]?in|addin|pyrevit|revizto|rhino inside|extension|toolset|third[- ]?party plugin|plugin missing|plugin failed|addin not loading)\\b"
+          ],
+          "Application Errors & Crashes": [
+            "\\b(revit (not opening|closes|crash|fatal error|not launching|hangs|stops working)|application (error|crash|issue)|app (crash|error)|unexpected shutdown|program not responding|application freeze|software stopped|runtime error)\\b"
+          ],
+          "System Performance & Hardware": [
+            "\\b(memory full|out of memory|blue screen|bsod|device config|hardware issue|heating|overheat|video driver|graphics driver|performance issue|slow response|lagging|system freeze|cpu high|ram usage|disk full|low storage)\\b"
+          ],
+          "File Access & Model": [
+            "\\b(file (corruption|access|issue|error|missing)|link model|model link|export|sync (fail(ure)?|error|issue)|save error|save failed|open model|model not loading|file locked|file not found|read-only file)\\b"
+          ],
+          "Software Requests": [
+            "\\b(trial version|plugin request|remove|uninstall|new software|software request|application request|install request|license request)\\b"
+          ],
+          "Network & Connectivity": [
+            "\\b(zscaler|vpn|network (connectivity|issue|error|problem)|timeout|connection lost|connection error|proxy|firewall|dns issue|latency|packet loss|network down)\\b"
+          ],
+          "Security & Vulnerabilities": [
+            "\\b(vulnerability|remote host|antivirus shutdown|Microsoft XDR|SOC|DLP|security breach|malware|phishing|unauthorized access|virus detected|threat found|intrusion)\\b"
+          ],
+          "Collaboration & Sharing": [
+            "\\b(shared drive|file sharing|collaboration issue|team access|permissions error|sharepoint|onedrive|google drive)\\b"
+          ]
+        },
+        "close_notes": {
+          "Restart/Reset": [
+            "\\b(reset|restart|reboot|power cycle|shutdown and start|system reset|soft reset|hard reset)\\b"
+          ],
+          "Install/Reinstall": [
+            "\\b(reinstall|rollback|installing|fresh install|installation again|clean install|install anew)\\b"
+          ],
+          "Replacement": [
+            "\\b(replace|change|profile|swap|new config|hardware replaced|component replaced)\\b"
+          ],
+          "Update/Patch": [
+            "\\b(patch|upgrade|hotfix|update applied|update installed|update completed)\\b"
+          ],
+          "Outage/Failure": [
+            "\\b(downtime|failure|service down|system outage|outage resolved|failure fixed)\\b"
+          ],
+          "Performance Tuning": [
+            "\\b(scale|optimize|tune|performance improved|system tuned|performance fix)\\b"
+          ],
+          "VPN": [
+            "\\b(zscaler|vpn|clear|vpn reset|vpn reconnect|vpn reconfigured)\\b"
+          ],
+          "Sync Operation": [
+            "\\b(sync|resync|synchronization|resynchronization|sync fixed|sync restored)\\b"
+          ],
+          "Communication": [
+            "\\b(contacted|informed|resolved itself|user notified|communicated|user updated|user informed)\\b"
+          ],
+          "Documentation": [
+            "\\b(logged|documented|noted|recorded|ticket updated|case noted)\\b"
+          ],
+          "Escalation": [
+            "\\b(escalated|sent to L2|sent to vendor|raised to support|escalated to management)\\b"
+          ]
+        },
+        "work_notes": {
+          "Communication & Follow-Up": [
+            "\\b(user contacted|awaiting response|escalated to|follow[- ]?up|called user|emailed user|waiting for reply|user updated|user informed|followed up|checked with user)\\b"
+          ],
+          "Investigation & Diagnosis": [
+            "\\b(debugged|replicated issue|root cause identified|drivers|troubleshoot(ed)?|analysis done|investigated|diagnosed|issue reproduced|error traced|logs analyzed)\\b"
+          ],
+          "Monitoring & Validation": [
+            "\\b(monitored|validated|checked logs|observed|watching system|tracking issue|system check|validation done|confirmed fix|tested resolution)\\b"
+          ],
+          "Escalation & Collaboration": [
+            "\\b(escalated to vendor|escalated to L2|collaborated with team|worked with support|engaged SME|consulted expert)\\b"
+          ],
+          "Resolution Actions": [
+            "\\b(applied fix|implemented solution|temporary workaround|permanent fix|resolved issue|patch applied)\\b"
+          ]
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-17T12:43:48.382284Z",
+      "note": "edit",
+      "templates": {
+        "short_description": {
+          "Installation & Update": [
+            "\\b(update failed|update error|patch failed|patch error|auto[- ]?install|installation (error|issue)|install failed|install error|version mismatch|update pop[- ]?up|upgrade|hotfix|setup failed|deployment issue|update pending|update required|update not applied)\\b"
+          ],
+          "License & Activation": [
+            "\\b(license expired|license issue|license not found|license invalid|subscription expired|viewer mode|flexnet (error|issue)|activation (fail(ed)?|error|issue)|serial key|product key|registration failed|activation code)\\b"
+          ],
+          "Cloud Access & ACC": [
+            "\\b(acc access|autodesk construction cloud|autodesk cloud|cloud (sync|issue|error|timeout|disconnected|unavailable)|bim360|bim 360|bim 360 error|cloud login|cloud authentication|cloud upload fail)\\b"
+          ],
+          "Plugin / Add-in / Tools": [
+            "\\b(plugin (install|error|issue|request)|add[- ]?in|addin|pyrevit|revizto|rhino inside|extension|toolset|third[- ]?party plugin|plugin missing|plugin failed|addin not loading|add-in error)\\b"
+          ],
+          "Application Errors & Crashes": [
+            "\\b(revit (not opening|does not open|won't open|closes|crash|crashes|fatal error|not launching|hangs|stops working)|application (error|crash|issue)|app (crash|error)|unexpected shutdown|program not responding|application freeze|software stopped|runtime error|fatal exception|dll error|stack trace)\\b"
+          ],
+          "System Performance & Hardware": [
+            "\\b(memory full|out of memory|insufficient memory|blue screen|bsod|device config|hardware issue|heating|overheat|video driver|graphics driver|gpu driver|performance issue|slow response|lagging|system freeze|cpu high|ram usage|disk full|low storage|disk io|iops)\\b"
+          ],
+          "PowerBi": [
+            "\\b(power ?bi|powerbi|power b i|visualization|dashboard|reporting|pbix|data model|power query|dataset error|report not loading|powerbi service|powerbi refresh failed)\\b"
+          ],
+          "File Access & Model": [
+            "\\b(file (corruption|access|issue|error|missing|locked|not found)|link model|model link|export|import|sync (fail(ure)?|error|issue)|save error|save failed|open model|model not loading|file locked|file not found|read[- ]?only file|file not accessible)\\b"
+          ],
+          "Software Requests": [
+            "\\b(trial version|plugin request|remove|uninstall|new software|software request|application request|install request|license request|request install)\\b"
+          ],
+          "Network & Connectivity": [
+            "\\b(zscaler|vpn|network (connectivity|issue|error|problem)|timeout|connection lost|connection error|proxy|proxy script|firewall|dns (issue|error)|latency|packet loss|network down|internet issue|wifi error|wired disconnect)\\b"
+          ],
+          "Security & Vulnerabilities": [
+            "\\b(vulnerability|remote host|antivirus shutdown|antivirus (error|disabled)|defender|crowdstrike|mcafee|endpoint protection|SOC|DLP|XDR|Microsoft XDR|security breach|malware|phishing|unauthorized access|virus detected|threat found|intrusion|ransomware)\\b"
+          ],
+          "Authentication & Login": [
+            "\\b(login failed|sign[- ]?in|sign in failed|authentication error|password issue|invalid credentials|login problem|account locked|account disabled|sso error|two[- ]?factor|mfa failure|otp failed)\\b"
+          ],
+          "Email & Communication": [
+            "\\b(email (error|issue|problem)|outlook (error|not opening)|exchange error|mail not sending|mailbox full|smtp error|imap error|mapi error|email delivery failed|teams (error|not working)|skype for business)\\b"
+          ],
+          "Printing & Devices": [
+            "\\b(printer (error|issue|problem)|print failed|printer offline|scanner issue|device not detected|usb error|driver missing|printer jam|print spooler error)\\b"
+          ],
+          "Database & Storage": [
+            "\\b(database (error|issue|problem)|sql error|sql server|oracle error|db connection failed|query timeout|storage full|disk error|data loss|backup failed|restore failed|snapshot error)\\b"
+          ],
+          "Configuration & Settings": [
+            "\\b(configuration (error|issue)|settings wrong|preferences not saved|policy error|group policy|gpo issue|config mismatch|registry error|ini file|config corrupted)\\b"
+          ],
+          "Access & Permissions": [
+            "\\b(access denied|permission error|unauthorized|restricted access|rights issue|role missing|privilege error|file permission|folder permission)\\b"
+          ],
+          "Performance & Latency": [
+            "\\b(slow|lag|delay|latency|sluggish|response time|timeout|high cpu|high memory|resource contention|system hang)\\b"
+          ],
+          "Collaboration & Sharing": [
+            "\\b(shared drive|file sharing|collaboration issue|team access|permissions error|sharepoint (error|issue)|onedrive (error|sync)|google drive|dropbox|teams share)\\b"
+          ],
+          "User Experience & UI": [
+            "\\b(ui issue|user interface|menu missing|toolbar error|layout problem|button not working|screen freeze|display issue|ui glitch|dialog not responding)\\b"
+          ],
+          "Data & Reporting": [
+            "\\b(report issue|data mismatch|analytics error|metrics wrong|dashboard not loading|report failed|data incorrect|report not generated|etl failure|data pipeline error)\\b"
+          ],
+          "General Errors": [
+            "\\b(error|issue|problem|failed|not working|doesn't work|does not work|broken|bug|unknown error)\\b"
+          ],
+          "Miscellaneous": [
+            "\\b(test|dummy|sample|unknown|other|misc|general|n/a|notcategorized|not categorized)\\b"
+          ],
+          "Browser & Web Access": [
+            "\\b(browser (error|issue)|chrome (error|crash)|edge (error|crash)|firefox (error|crash)|webpage not loading|http error|http 404|http 500|ssl error|certificate (error|expired)|tls error)\\b"
+          ],
+          "Office Applications": [
+            "\\b(word (error|issue)|excel (error|issue)|powerpoint (error|issue)|office crash|office not opening|macro error|spreadsheet issue|outlook crash)\\b"
+          ],
+          "CAD/BIM Applications": [
+            "\\b(autocad|auto[- ]?cad|civil3d|civil 3d|navisworks|infraworks|3ds max|3dsmax|maya|cad error|bim issue|drawing not opening|dwg error)\\b"
+          ],
+          "Virtualization & Remote Access": [
+            "\\b(vmware|virtualbox|virtual machine|remote desktop|rdp error|citrix|vdi issue|hyper[- ]?v|remote access failed)\\b"
+          ],
+          "Mobile & Device Management": [
+            "\\b(mobile app error|intune|mdm|device enrollment|phone issue|tablet issue|ios error|android error|mobile device management)\\b"
+          ],
+          "Backup & Recovery": [
+            "\\b(backup failed|restore failed|recovery error|snapshot error|restore point|disaster recovery|backup job failed)\\b"
+          ],
+          "Integration & API": [
+            "\\b(api error|integration failed|webhook issue|service call failed|json error|xml error|soap error|rest api fail)\\b"
+          ],
+          "Scheduler & Jobs": [
+            "\\b(job failed|task scheduler|cron error|batch job|automation failed|script error|etl job failed|scheduled task failed)\\b"
+          ],
+          "Updates & Notifications": [
+            "\\b(notification not received|alert missing|update notification|system alert|popup error|email alert failed)\\b"
+          ]
+        },
+        "description": {
+          "Installation & Update": [
+            "\\b(update failed|update error|patch failed|patch error|auto[- ]?install|installation (error|issue)|install failed|install error|version mismatch|update pop[- ]?up|upgrade|hotfix|setup failed|deployment issue|update pending|update required|update not applied)\\b"
+          ],
+          "License & Activation": [
+            "\\b(license expired|license issue|license not found|license invalid|subscription expired|viewer mode|flexnet (error|issue)|activation (fail(ed)?|error|issue)|serial key|product key|registration failed|activation code)\\b"
+          ],
+          "Cloud Access & ACC": [
+            "\\b(acc access|autodesk construction cloud|autodesk cloud|cloud (sync|issue|error|timeout|disconnected|unavailable)|bim360|bim 360|bim 360 error|cloud login|cloud authentication|cloud upload fail)\\b"
+          ],
+          "Plugin / Add-in / Tools": [
+            "\\b(plugin (install|error|issue|request)|add[- ]?in|addin|pyrevit|revizto|rhino inside|extension|toolset|third[- ]?party plugin|plugin missing|plugin failed|addin not loading|add-in error)\\b"
+          ],
+          "Application Errors & Crashes": [
+            "\\b(revit (not opening|does not open|won't open|closes|crash|crashes|fatal error|not launching|hangs|stops working)|application (error|crash|issue)|app (crash|error)|unexpected shutdown|program not responding|application freeze|software stopped|runtime error|fatal exception|dll error|stack trace)\\b"
+          ],
+          "System Performance & Hardware": [
+            "\\b(memory full|out of memory|insufficient memory|blue screen|bsod|device config|hardware issue|heating|overheat|video driver|graphics driver|gpu driver|performance issue|slow response|lagging|system freeze|cpu high|ram usage|disk full|low storage|disk io|iops)\\b"
+          ],
+          "PowerBi": [
+            "\\b(power ?bi|powerbi|power b i|visualization|dashboard|reporting|pbix|data model|power query|dataset error|report not loading|powerbi service|powerbi refresh failed)\\b"
+          ],
+          "File Access & Model": [
+            "\\b(file (corruption|access|issue|error|missing|locked|not found)|link model|model link|export|import|sync (fail(ure)?|error|issue)|save error|save failed|open model|model not loading|file locked|file not found|read[- ]?only file|file not accessible)\\b"
+          ],
+          "Software Requests": [
+            "\\b(trial version|plugin request|remove|uninstall|new software|software request|application request|install request|license request|request install)\\b"
+          ],
+          "Network & Connectivity": [
+            "\\b(zscaler|vpn|network (connectivity|issue|error|problem)|timeout|connection lost|connection error|proxy|proxy script|firewall|dns (issue|error)|latency|packet loss|network down|internet issue|wifi error|wired disconnect)\\b"
+          ],
+          "Security & Vulnerabilities": [
+            "\\b(vulnerability|remote host|antivirus shutdown|antivirus (error|disabled)|defender|crowdstrike|mcafee|endpoint protection|SOC|DLP|XDR|Microsoft XDR|security breach|malware|phishing|unauthorized access|virus detected|threat found|intrusion|ransomware)\\b"
+          ],
+          "Authentication & Login": [
+            "\\b(login failed|sign[- ]?in|sign in failed|authentication error|password issue|invalid credentials|login problem|account locked|account disabled|sso error|two[- ]?factor|mfa failure|otp failed)\\b"
+          ],
+          "Email & Communication": [
+            "\\b(email (error|issue|problem)|outlook (error|not opening)|exchange error|mail not sending|mailbox full|smtp error|imap error|mapi error|email delivery failed|teams (error|not working)|skype for business)\\b"
+          ],
+          "Printing & Devices": [
+            "\\b(printer (error|issue|problem)|print failed|printer offline|scanner issue|device not detected|usb error|driver missing|printer jam|print spooler error)\\b"
+          ],
+          "Database & Storage": [
+            "\\b(database (error|issue|problem)|sql error|sql server|oracle error|db connection failed|query timeout|storage full|disk error|data loss|backup failed|restore failed|snapshot error)\\b"
+          ],
+          "Configuration & Settings": [
+            "\\b(configuration (error|issue)|settings wrong|preferences not saved|policy error|group policy|gpo issue|config mismatch|registry error|ini file|config corrupted)\\b"
+          ],
+          "Access & Permissions": [
+            "\\b(access denied|permission error|unauthorized|restricted access|rights issue|role missing|privilege error|file permission|folder permission)\\b"
+          ],
+          "Performance & Latency": [
+            "\\b(slow|lag|delay|latency|sluggish|response time|timeout|high cpu|high memory|resource contention|system hang)\\b"
+          ],
+          "Collaboration & Sharing": [
+            "\\b(shared drive|file sharing|collaboration issue|team access|permissions error|sharepoint (error|issue)|onedrive (error|sync)|google drive|dropbox|teams share)\\b"
+          ],
+          "User Experience & UI": [
+            "\\b(ui issue|user interface|menu missing|toolbar error|layout problem|button not working|screen freeze|display issue|ui glitch|dialog not responding)\\b"
+          ],
+          "Data & Reporting": [
+            "\\b(report issue|data mismatch|analytics error|metrics wrong|dashboard not loading|report failed|data incorrect|report not generated|etl failure|data pipeline error)\\b"
+          ],
+          "Browser & Web Access": [
+            "\\b(browser (error|issue)|chrome (error|crash)|edge (error|crash)|firefox (error|crash)|webpage not loading|http error|http 404|http 500|ssl error|certificate (error|expired)|tls error)\\b"
+          ],
+          "Office Applications": [
+            "\\b(word (error|issue)|excel (error|issue)|powerpoint (error|issue)|office crash|office not opening|macro error|spreadsheet issue|outlook crash)\\b"
+          ],
+          "CAD/BIM Applications": [
+            "\\b(autocad|auto[- ]?cad|civil3d|civil 3d|navisworks|infraworks|3ds max|3dsmax|maya|cad error|bim issue|drawing not opening|dwg error)\\b"
+          ],
+          "Virtualization & Remote Access": [
+            "\\b(vmware|virtualbox|virtual machine|remote desktop|rdp error|citrix|vdi issue|hyper[- ]?v|remote access failed)\\b"
+          ],
+          "Mobile & Device Management": [
+            "\\b(mobile app error|intune|mdm|device enrollment|phone issue|tablet issue|ios error|android error|mobile device management)\\b"
+          ],
+          "Backup & Recovery": [
+            "\\b(backup failed|restore failed|recovery error|snapshot error|restore point|disaster recovery|backup job failed)\\b"
+          ],
+          "Integration & API": [
+            "\\b(api error|integration failed|webhook issue|service call failed|json error|xml error|soap error|rest api fail)\\b"
+          ],
+          "Scheduler & Jobs": [
+            "\\b(job failed|task scheduler|cron error|batch job|automation failed|script error|etl job failed|scheduled task failed)\\b"
+          ],
+          "Updates & Notifications": [
+            "\\b(notification not received|alert missing|update notification|system alert|popup error|email alert failed)\\b"
+          ],
+          "General Errors": [
+            "\\b(error|issue|problem|failed|not working|doesn't work|does not work|broken|bug|unknown error)\\b"
+          ],
+          "Miscellaneous": [
+            "\\b(test|dummy|sample|unknown|other|misc|general|n/a|notcategorized|not categorized)\\b"
+          ]
+        },
+        "close_notes": {
+          "Restart/Reset": [
+            "\\b(reset|restart|reboot|power cycle|shutdown and start|system reset|soft reset|hard reset|rebooted system)\\b"
+          ],
+          "Install/Reinstall": [
+            "\\b(reinstall|reinstalled|rollback|installing|fresh install|installation again|clean install|install anew|repackaged)\\b"
+          ],
+          "Replacement": [
+            "\\b(replace|replaced|change|profile|swap|new config|hardware replaced|component replaced|new device issued)\\b"
+          ],
+          "Update/Patch": [
+            "\\b(patch|patched|upgrade|upgraded|hotfix|update applied|update installed|update completed|patch deployed)\\b"
+          ],
+          "Outage/Failure": [
+            "\\b(downtime|failure|service down|system outage|outage resolved|failure fixed|service restored)\\b"
+          ],
+          "Performance Tuning": [
+            "\\b(scale|optimize|optimized|tune|tuned|performance improved|system tuned|performance fix)\\b"
+          ],
+          "VPN": [
+            "\\b(zscaler|vpn|vpn reset|vpn reconnect|vpn reconfigured|clear vpn|vpn credentials reset)\\b"
+          ],
+          "Sync Operation": [
+            "\\b(sync|resync|synchronization|resynchronization|sync fixed|sync restored|sync resumed)\\b"
+          ],
+          "Communication": [
+            "\\b(contacted|informed|resolved itself|user notified|communicated|user updated|user informed|notified user)\\b"
+          ],
+          "Documentation": [
+            "\\b(logged|documented|noted|recorded|ticket updated|case noted|documented steps|kb updated)\\b"
+          ],
+          "Escalation": [
+            "\\b(escalated|escalated to L2|sent to L2|sent to vendor|raised to support|escalated to management|forwarded to higher support|escalation initiated)\\b"
+          ],
+          "Monitoring": [
+            "\\b(monitored|watching|tracking|observed|kept under observation|system monitored|follow up monitoring|monitoring continued)\\b"
+          ],
+          "Workaround": [
+            "\\b(workaround applied|temporary fix|manual workaround|alternative solution|quick fix|stopgap)\\b"
+          ],
+          "Closure": [
+            "\\b(closed|resolved|completed|ticket closed|case closed|incident closed|issue closed|marked resolved)\\b"
+          ],
+          "Rollback": [
+            "\\b(rollback|rolled back|restore previous version|downgraded|reverted change)\\b"
+          ],
+          "Vendor Fix": [
+            "\\b(vendor fix|vendor patch|waiting for vendor|vendor resolution|vendor provided fix)\\b"
+          ],
+          "Permanent Resolution": [
+            "\\b(permanent fix|final resolution|issue resolved permanently|root cause fixed|rca completed)\\b"
+          ],
+          "User Action": [
+            "\\b(user resolved|user fixed|user confirmed|self resolved|user performed steps)\\b"
+          ]
+        },
+        "work_notes": {
+          "Communication & Follow-Up": [
+            "\\b(user contacted|awaiting response|escalated to|follow[- ]?up|called user|emailed user|waiting for reply|user updated|user informed|followed up|checked with user|left voicemail)\\b"
+          ],
+          "Investigation & Diagnosis": [
+            "\\b(debugged|debugging|replicated issue|root cause identified|drivers|troubleshoot(ed)?|troubleshooting|analysis done|investigated|diagnosed|issue reproduced|error traced|logs analyzed|log review)\\b"
+          ],
+          "Monitoring & Validation": [
+            "\\b(monitored|validated|checked logs|observed|watching system|tracking issue|system check|validation done|confirmed fix|tested resolution|smoke tested)\\b"
+          ],
+          "Escalation & Collaboration": [
+            "\\b(escalated to vendor|escalated to L2|collaborated with team|worked with support|engaged SME|consulted expert|contacted vendor|vendor engaged)\\b"
+          ],
+          "Resolution Actions": [
+            "\\b(applied fix|implemented solution|temporary workaround|permanent fix|resolved issue|patch applied|fix deployed|code change|config update)\\b"
+          ],
+          "Root Cause Analysis": [
+            "\\b(root cause analysis|rca|cause identified|incident analysis|problem determination|postmortem)\\b"
+          ],
+          "Testing & Verification": [
+            "\\b(testing done|verified|validation complete|fix tested|qa passed|confirmed resolution|user acceptance tested)\\b"
+          ],
+          "Knowledge Base Reference": [
+            "\\b(kb article|knowledge base|documentation referred|manual consulted|reference article|wiki updated)\\b"
+          ],
+          "Pending External": [
+            "\\b(waiting for vendor|awaiting external|third party pending|external dependency|awaiting supplier)\\b"
+          ],
+          "Monitoring Notes": [
+            "\\b(monitoring continued|observed over time|hourly checks|daily checks|monitoring scheduled)\\b"
+          ],
+          "Miscellaneous": [
+            "\\b(test|dummy|sample|other|misc|general|n/a|notcategorized|not categorized)\\b"
+          ]
+        }
+      }
+    },
+    {
+      "timestamp": "2025-11-17T16:00:28.721553Z",
+      "note": "edit",
+      "templates": {
+        "short_description": {
+          "Installation & Update": [
+            "\\b(update failed|update error|patch failed|patch error|auto[- ]?install|installation (error|issue)|install failed|install error|version mismatch|update pop[- ]?up|upgrade|hotfix|setup failed|deployment issue|update pending|update required|update not applied)\\b"
+          ],
+          "License & Activation": [
+            "\\b(license expired|license issue|license not found|license invalid|subscription expired|viewer mode|flexnet (error|issue)|activation (fail(ed)?|error|issue)|serial key|product key|registration failed|activation code)\\b"
+          ],
+          "Cloud Access & ACC": [
+            "\\b(acc access|autodesk construction cloud|autodesk cloud|cloud (sync|issue|error|timeout|disconnected|unavailable)|bim360|bim 360|bim 360 error|cloud login|cloud authentication|cloud upload fail)\\b"
+          ],
+          "Plugin / Add-in / Tools": [
+            "\\b(plugin (install|error|issue|request)|add[- ]?in|addin|pyrevit|revizto|rhino inside|extension|toolset|third[- ]?party plugin|plugin missing|plugin failed|addin not loading|add-in error)\\b"
+          ],
+          "Application Errors & Crashes": [
+            "\\b(revit (not opening|does not open|won't open|closes|crash|crashes|fatal error|not launching|hangs|stops working)|application (error|crash|issue)|app (crash|error)|unexpected shutdown|program not responding|application freeze|software stopped|runtime error|fatal exception|dll error|stack trace)\\b"
+          ],
+          "System Performance & Hardware": [
+            "\\b(memory full|out of memory|insufficient memory|blue screen|bsod|device config|hardware issue|heating|overheat|video driver|graphics driver|gpu driver|performance issue|slow response|lagging|system freeze|cpu high|ram usage|disk full|low storage|disk io|iops)\\b"
+          ],
+          "PowerBi": [
+            "\\b(power ?bi|powerbi|power b i|visualization|dashboard|reporting|pbix|data model|power query|dataset error|report not loading|powerbi service|powerbi refresh failed)\\b"
+          ],
+          "File Access & Model": [
+            "\\b(file (corruption|access|issue|error|missing|locked|not found)|link model|model link|export|import|sync (fail(ure)?|error|issue)|save error|save failed|open model|model not loading|file locked|file not found|read[- ]?only file|file not accessible)\\b"
+          ],
+          "Software Requests": [
+            "\\b(trial version|plugin request|remove|uninstall|new software|software request|application request|install request|license request|request install)\\b"
+          ],
+          "Network & Connectivity": [
+            "\\b(zscaler|vpn|network (connectivity|issue|error|problem)|timeout|connection lost|connection error|proxy|proxy script|firewall|dns (issue|error)|latency|packet loss|network down|internet issue|wifi error|wired disconnect)\\b"
+          ],
+          "Security & Vulnerabilities": [
+            "\\b(vulnerability|remote host|antivirus shutdown|antivirus (error|disabled)|defender|crowdstrike|mcafee|endpoint protection|SOC|DLP|XDR|Microsoft XDR|security breach|malware|phishing|unauthorized access|virus detected|threat found|intrusion|ransomware)\\b"
+          ],
+          "Authentication & Login": [
+            "\\b(login failed|sign[- ]?in|sign in failed|authentication error|password issue|invalid credentials|login problem|account locked|account disabled|sso error|two[- ]?factor|mfa failure|otp failed)\\b"
+          ],
+          "Email & Communication": [
+            "\\b(email (error|issue|problem)|outlook (error|not opening)|exchange error|mail not sending|mailbox full|smtp error|imap error|mapi error|email delivery failed|teams (error|not working)|skype for business)\\b"
+          ],
+          "Printing & Devices": [
+            "\\b(printer (error|issue|problem)|print failed|printer offline|scanner issue|device not detected|usb error|driver missing|printer jam|print spooler error)\\b"
+          ],
+          "Database & Storage": [
+            "\\b(database (error|issue|problem)|sql error|sql server|oracle error|db connection failed|query timeout|storage full|disk error|data loss|backup failed|restore failed|snapshot error)\\b"
+          ],
+          "Configuration & Settings": [
+            "\\b(configuration (error|issue)|settings wrong|preferences not saved|policy error|group policy|gpo issue|config mismatch|registry error|ini file|config corrupted)\\b"
+          ],
+          "Access & Permissions": [
+            "\\b(access denied|permission error|unauthorized|restricted access|rights issue|role missing|privilege error|file permission|folder permission)\\b"
+          ],
+          "Performance & Latency": [
+            "\\b(slow|lag|delay|latency|sluggish|response time|timeout|high cpu|high memory|resource contention|system hang)\\b"
+          ],
+          "Collaboration & Sharing": [
+            "\\b(shared drive|file sharing|collaboration issue|team access|permissions error|sharepoint (error|issue)|onedrive sync|google drive|dropbox|teams share)|sync)\\b"
+          ],
+          "User Experience & UI": [
+            "\\b(ui issue|user interface|menu missing|toolbar error|layout problem|button not working|screen freeze|display issue|ui glitch|dialog not responding)\\b"
+          ],
+          "Data & Reporting": [
+            "\\b(report issue|data mismatch|analytics error|metrics wrong|dashboard not loading|report failed|data incorrect|report not generated|etl failure|data pipeline error)\\b"
+          ],
+          "General Errors": [
+            "\\b(error|issue|problem|failed|not working|doesn't work|does not work|broken|bug|unknown error)\\b"
+          ],
+          "Miscellaneous": [
+            "\\b(test|dummy|sample|unknown|other|misc|general|n/a|notcategorized|not categorized)\\b"
+          ],
+          "Browser & Web Access": [
+            "\\b(browser (error|issue)|chrome (error|crash)|edge (error|crash)|firefox (error|crash)|webpage not loading|http error|http 404|http 500|ssl error|certificate (error|expired)|tls error)\\b"
+          ],
+          "Office Applications": [
+            "\\b(word (error|issue)|excel (error|issue)|powerpoint (error|issue)|office crash|office not opening|macro error|spreadsheet issue|outlook crash)\\b"
+          ],
+          "CAD/BIM Applications": [
+            "\\b(autocad|auto[- ]?cad|civil3d|civil 3d|navisworks|infraworks|3ds max|3dsmax|maya|cad error|bim issue|drawing not opening|dwg error)\\b"
+          ],
+          "Virtualization & Remote Access": [
+            "\\b(vmware|virtualbox|virtual machine|remote desktop|rdp error|citrix|vdi issue|hyper[- ]?v|remote access failed)\\b"
+          ],
+          "Mobile & Device Management": [
+            "\\b(mobile app error|intune|mdm|device enrollment|phone issue|tablet issue|ios error|android error|mobile device management)\\b"
+          ],
+          "Backup & Recovery": [
+            "\\b(backup failed|restore failed|recovery error|snapshot error|restore point|disaster recovery|backup job failed)\\b"
+          ],
+          "Integration & API": [
+            "\\b(api error|integration failed|webhook issue|service call failed|json error|xml error|soap error|rest api fail)\\b"
+          ],
+          "Scheduler & Jobs": [
+            "\\b(job failed|task scheduler|cron error|batch job|automation failed|script error|etl job failed|scheduled task failed)\\b"
+          ],
+          "Updates & Notifications": [
+            "\\b(notification not received|alert missing|update notification|system alert|popup error|email alert failed)\\b"
+          ]
+        },
+        "description": {
+          "Installation & Update": [
+            "\\b(update failed|update error|patch failed|patch error|auto[- ]?install|installation (error|issue)|install failed|install error|version mismatch|update pop[- ]?up|upgrade|hotfix|setup failed|deployment issue|update pending|update required|update not applied)\\b"
+          ],
+          "License & Activation": [
+            "\\b(license expired|license issue|license not found|license invalid|subscription expired|viewer mode|flexnet (error|issue)|activation (fail(ed)?|error|issue)|serial key|product key|registration failed|activation code)\\b"
+          ],
+          "Cloud Access & ACC": [
+            "\\b(acc access|autodesk construction cloud|autodesk cloud|cloud (sync|issue|error|timeout|disconnected|unavailable)|bim360|bim 360|bim 360 error|cloud login|cloud authentication|cloud upload fail)\\b"
+          ],
+          "Plugin / Add-in / Tools": [
+            "\\b(plugin (install|error|issue|request)|add[- ]?in|addin|pyrevit|revizto|rhino inside|extension|toolset|third[- ]?party plugin|plugin missing|plugin failed|addin not loading|add-in error)\\b"
+          ],
+          "Application Errors & Crashes": [
+            "\\b(revit (not opening|does not open|won't open|closes|crash|crashes|fatal error|not launching|hangs|stops working)|application (error|crash|issue)|app (crash|error)|unexpected shutdown|program not responding|application freeze|software stopped|runtime error|fatal exception|dll error|stack trace)\\b"
+          ],
+          "System Performance & Hardware": [
+            "\\b(memory full|out of memory|insufficient memory|blue screen|bsod|device config|hardware issue|heating|overheat|video driver|graphics driver|gpu driver|performance issue|slow response|lagging|system freeze|cpu high|ram usage|disk full|low storage|disk io|iops)\\b"
+          ],
+          "PowerBi": [
+            "\\b(power ?bi|powerbi|power b i|visualization|dashboard|reporting|pbix|data model|power query|dataset error|report not loading|powerbi service|powerbi refresh failed)\\b"
+          ],
+          "File Access & Model": [
+            "\\b(file (corruption|access|issue|error|missing|locked|not found)|link model|model link|export|import|sync (fail(ure)?|error|issue)|save error|save failed|open model|model not loading|file locked|file not found|read[- ]?only file|file not accessible)\\b"
+          ],
+          "Software Requests": [
+            "\\b(trial version|plugin request|remove|uninstall|new software|software request|application request|install request|license request|request install)\\b"
+          ],
+          "Network & Connectivity": [
+            "\\b(zscaler|vpn|network (connectivity|issue|error|problem)|timeout|connection lost|connection error|proxy|proxy script|firewall|dns (issue|error)|latency|packet loss|network down|internet issue|wifi error|wired disconnect)\\b"
+          ],
+          "Security & Vulnerabilities": [
+            "\\b(vulnerability|remote host|antivirus shutdown|antivirus (error|disabled)|defender|crowdstrike|mcafee|endpoint protection|SOC|DLP|XDR|Microsoft XDR|security breach|malware|phishing|unauthorized access|virus detected|threat found|intrusion|ransomware)\\b"
+          ],
+          "Authentication & Login": [
+            "\\b(login failed|sign[- ]?in|sign in failed|authentication error|password issue|invalid credentials|login problem|account locked|account disabled|sso error|two[- ]?factor|mfa failure|otp failed)\\b"
+          ],
+          "Email & Communication": [
+            "\\b(email (error|issue|problem)|outlook (error|not opening)|exchange error|mail not sending|mailbox full|smtp error|imap error|mapi error|email delivery failed|teams (error|not working)|skype for business)\\b"
+          ],
+          "Printing & Devices": [
+            "\\b(printer (error|issue|problem)|print failed|printer offline|scanner issue|device not detected|usb error|driver missing|printer jam|print spooler error)\\b"
+          ],
+          "Database & Storage": [
+            "\\b(database (error|issue|problem)|sql error|sql server|oracle error|db connection failed|query timeout|storage full|disk error|data loss|backup failed|restore failed|snapshot error)\\b"
+          ],
+          "Configuration & Settings": [
+            "\\b(configuration (error|issue)|settings wrong|preferences not saved|policy error|group policy|gpo issue|config mismatch|registry error|ini file|config corrupted)\\b"
+          ],
+          "Access & Permissions": [
+            "\\b(access denied|permission error|unauthorized|restricted access|rights issue|role missing|privilege error|file permission|folder permission)\\b"
+          ],
+          "Performance & Latency": [
+            "\\b(slow|lag|delay|latency|sluggish|response time|timeout|high cpu|high memory|resource contention|system hang)\\b"
+          ],
+          "Collaboration & Sharing": [
+            "\\b(shared drive|file sharing|collaboration issue|team access|permissions error|sharepoint (error|issue)|onedrive (error|sync)|google drive|dropbox|teams share)\\b"
+          ],
+          "User Experience & UI": [
+            "\\b(ui issue|user interface|menu missing|toolbar error|layout problem|button not working|screen freeze|display issue|ui glitch|dialog not responding)\\b"
+          ],
+          "Data & Reporting": [
+            "\\b(report issue|data mismatch|analytics error|metrics wrong|dashboard not loading|report failed|data incorrect|report not generated|etl failure|data pipeline error)\\b"
+          ],
+          "Browser & Web Access": [
+            "\\b(browser (error|issue)|chrome (error|crash)|edge (error|crash)|firefox (error|crash)|webpage not loading|http error|http 404|http 500|ssl error|certificate (error|expired)|tls error)\\b"
+          ],
+          "Office Applications": [
+            "\\b(word (error|issue)|excel (error|issue)|powerpoint (error|issue)|office crash|office not opening|macro error|spreadsheet issue|outlook crash)\\b"
+          ],
+          "CAD/BIM Applications": [
+            "\\b(autocad|auto[- ]?cad|civil3d|civil 3d|navisworks|infraworks|3ds max|3dsmax|maya|cad error|bim issue|drawing not opening|dwg error)\\b"
+          ],
+          "Virtualization & Remote Access": [
+            "\\b(vmware|virtualbox|virtual machine|remote desktop|rdp error|citrix|vdi issue|hyper[- ]?v|remote access failed)\\b"
+          ],
+          "Mobile & Device Management": [
+            "\\b(mobile app error|intune|mdm|device enrollment|phone issue|tablet issue|ios error|android error|mobile device management)\\b"
+          ],
+          "Backup & Recovery": [
+            "\\b(backup failed|restore failed|recovery error|snapshot error|restore point|disaster recovery|backup job failed)\\b"
+          ],
+          "Integration & API": [
+            "\\b(api error|integration failed|webhook issue|service call failed|json error|xml error|soap error|rest api fail)\\b"
+          ],
+          "Scheduler & Jobs": [
+            "\\b(job failed|task scheduler|cron error|batch job|automation failed|script error|etl job failed|scheduled task failed)\\b"
+          ],
+          "Updates & Notifications": [
+            "\\b(notification not received|alert missing|update notification|system alert|popup error|email alert failed)\\b"
+          ],
+          "General Errors": [
+            "\\b(error|issue|problem|failed|not working|doesn't work|does not work|broken|bug|unknown error)\\b"
+          ],
+          "Miscellaneous": [
+            "\\b(test|dummy|sample|unknown|other|misc|general|n/a|notcategorized|not categorized)\\b"
+          ]
+        },
+        "close_notes": {
+          "Restart/Reset": [
+            "\\b(reset|restart|reboot|power cycle|shutdown and start|system reset|soft reset|hard reset|rebooted system)\\b"
+          ],
+          "Install/Reinstall": [
+            "\\b(reinstall|reinstalled|rollback|installing|fresh install|installation again|clean install|install anew|repackaged)\\b"
+          ],
+          "Replacement": [
+            "\\b(replace|replaced|change|profile|swap|new config|hardware replaced|component replaced|new device issued)\\b"
+          ],
+          "Update/Patch": [
+            "\\b(patch|patched|upgrade|upgraded|hotfix|update applied|update installed|update completed|patch deployed)\\b"
+          ],
+          "Outage/Failure": [
+            "\\b(downtime|failure|service down|system outage|outage resolved|failure fixed|service restored)\\b"
+          ],
+          "Performance Tuning": [
+            "\\b(scale|optimize|optimized|tune|tuned|performance improved|system tuned|performance fix)\\b"
+          ],
+          "VPN": [
+            "\\b(zscaler|vpn|vpn reset|vpn reconnect|vpn reconfigured|clear vpn|vpn credentials reset)\\b"
+          ],
+          "Sync Operation": [
+            "\\b(sync|resync|synchronization|resynchronization|sync fixed|sync restored|sync resumed)\\b"
+          ],
+          "Communication": [
+            "\\b(contacted|informed|resolved itself|user notified|communicated|user updated|user informed|notified user)\\b"
+          ],
+          "Documentation": [
+            "\\b(logged|documented|noted|recorded|ticket updated|case noted|documented steps|kb updated)\\b"
+          ],
+          "Escalation": [
+            "\\b(escalated|escalated to L2|sent to L2|sent to vendor|raised to support|escalated to management|forwarded to higher support|escalation initiated)\\b"
+          ],
+          "Monitoring": [
+            "\\b(monitored|watching|tracking|observed|kept under observation|system monitored|follow up monitoring|monitoring continued)\\b"
+          ],
+          "Workaround": [
+            "\\b(workaround applied|temporary fix|manual workaround|alternative solution|quick fix|stopgap)\\b"
+          ],
+          "Closure": [
+            "\\b(closed|resolved|completed|ticket closed|case closed|incident closed|issue closed|marked resolved)\\b"
+          ],
+          "Rollback": [
+            "\\b(rollback|rolled back|restore previous version|downgraded|reverted change)\\b"
+          ],
+          "Vendor Fix": [
+            "\\b(vendor fix|vendor patch|waiting for vendor|vendor resolution|vendor provided fix)\\b"
+          ],
+          "Permanent Resolution": [
+            "\\b(permanent fix|final resolution|issue resolved permanently|root cause fixed|rca completed)\\b"
+          ],
+          "User Action": [
+            "\\b(user resolved|user fixed|user confirmed|self resolved|user performed steps)\\b"
+          ]
+        },
+        "work_notes": {
+          "Communication & Follow-Up": [
+            "\\b(user contacted|awaiting response|escalated to|follow[- ]?up|called user|emailed user|waiting for reply|user updated|user informed|followed up|checked with user|left voicemail)\\b"
+          ],
+          "Investigation & Diagnosis": [
+            "\\b(debugged|debugging|replicated issue|root cause identified|drivers|troubleshoot(ed)?|troubleshooting|analysis done|investigated|diagnosed|issue reproduced|error traced|logs analyzed|log review)\\b"
+          ],
+          "Monitoring & Validation": [
+            "\\b(monitored|validated|checked logs|observed|watching system|tracking issue|system check|validation done|confirmed fix|tested resolution|smoke tested)\\b"
+          ],
+          "Escalation & Collaboration": [
+            "\\b(escalated to vendor|escalated to L2|collaborated with team|worked with support|engaged SME|consulted expert|contacted vendor|vendor engaged)\\b"
+          ],
+          "Resolution Actions": [
+            "\\b(applied fix|implemented solution|temporary workaround|permanent fix|resolved issue|patch applied|fix deployed|code change|config update)\\b"
+          ],
+          "Root Cause Analysis": [
+            "\\b(root cause analysis|rca|cause identified|incident analysis|problem determination|postmortem)\\b"
+          ],
+          "Testing & Verification": [
+            "\\b(testing done|verified|validation complete|fix tested|qa passed|confirmed resolution|user acceptance tested)\\b"
+          ],
+          "Knowledge Base Reference": [
+            "\\b(kb article|knowledge base|documentation referred|manual consulted|reference article|wiki updated)\\b"
+          ],
+          "Pending External": [
+            "\\b(waiting for vendor|awaiting external|third party pending|external dependency|awaiting supplier)\\b"
+          ],
+          "Monitoring Notes": [
+            "\\b(monitoring continued|observed over time|hourly checks|daily checks|monitoring scheduled)\\b"
+          ],
+          "Miscellaneous": [
+            "\\b(test|dummy|sample|other|misc|general|n/a|notcategorized|not categorized)\\b"
+          ]
+        }
+      }
+    },
+    {
+      "timestamp": "2025-12-09T13:33:15.085894Z",
+      "note": "edit",
+      "templates": {
+        "short_description": {
+          "Installation & Update": [
+            "\\b(update failed|update error|patch failed|patch error|auto[- ]?install|installation (error|issue)|install failed|install error|version mismatch|update pop[- ]?up|upgrade|hotfix|setup failed|deployment issue|update pending|update required|update not applied|reinstallation required|failed deployment|connector issue|install|uninstall|update fails|requesting|intune|latest version|updating|downloading|download|unable to download)\\b"
+          ],
+          "License & Activation": [
+            "\\b(license expired|license issue|license not found|license invalid|subscription expired|viewer mode|flexnet (error|issue)|activation (fail(ed)?|error|issue)|serial key|product key|registration failed|activation code|license unavailable|license manager error|no active subscription|fetch license|plugin license|License|access|login|expired)\\b"
+          ],
+          "Cloud Access & ACC": [
+            "\\b(acc access|autodesk construction cloud|autodesk cloud|cloud (sync|issue|error|timeout|disconnected|unavailable)|bim360|bim 360|bim 360 error|cloud login|cloud authentication|cloud upload fail|cloud model|autodesk docs|not a member|revit link missing|cloud worksharing)\\b"
+          ],
+          "Plugin / Add-in / Tools": [
+            "\\b(plugin (install|error|issue|request)|add[- ]?in|addin|pyrevit|revizto|rhino inside|extension|toolset|third[- ]?party plugin|plugin missing|plugin failed|addin not loading|add-in error|prosheet|toolkit manager|stabicad|tekla|diroots|rtv tools|axis plugin|rhino plug|ProjectWise|Bluebeam|Synchro|MM-MIC|RTVtools|GRAITEC)\\b"
+          ],
+          "Application Errors & Crashes": [
+            "\\b(revit (not opening|does not open|won't open|closes|crash|crashes|fatal error|not launching|hangs|stops working|shuts|worker)|application (error|crash|issue)|app (crash|error)|unexpected shutdown|program not responding|application freeze|software stopped|runtime error|fatal exception|dll error|stack trace|database problem|licensing service|not responding|crashing|shutting down|laptop hanging|crashed|not working|cannot load|automatically closed|shut down automatically|graphic|system failure|opening|failed|fails|not open|not visible|can't open)\\b"
+          ],
+          "System Performance & Hardware": [
+            "\\b(memory full|out of memory|insufficient memory|blue screen|bsod|device config|hardware issue|heating|overheat|video driver|graphics driver|gpu driver|performance issue|slow response|lagging|system freeze|cpu high|ram usage|disk full|low storage|disk io|iops|laptop performance|graphics initialization|performing|very slow|freezes|laptop hanging|hanging|freeze|stopped|not functioning|unable to use|graphics|printer|utilization|shuts down|hard disk)\\b"
+          ],
+          "PowerBi": [
+            "\\b(power ?bi|powerbi|power b i|visualization|dashboard|reporting|pbix|data model|power query|dataset error|report not loading|powerbi service|powerbi refresh failed)\\b"
+          ],
+          "File Access & Model": [
+            "\\b(file (corruption|access|issue|error|missing|locked|not found)|link model|model link|export|import|sync (fail(ure)?|error|issue)|save error|save failed|open model|model not loading|file locked|file not found|read[- ]?only file|file not accessible|file loading|template|family missing|external tool|model not found|ifc incompatibility|drawings|cloud sharing|models|model|schema|project link|linking|integration)\\b"
+          ],
+          "Software Requests": [
+            "\\b(trial version|plugin request|remove|uninstall|new software|software request|application request|install request|license request|request install|software install|non-standard software|environment plugin|toolkit setup|version request|rhino add-on|latest version|update|required|need|request)\\b"
+          ],
+          "Network & Connectivity": [
+            "\\b(zscaler|vpn|network (connectivity|issue|error|problem)|timeout|connection lost|connection error|proxy|proxy script|firewall|dns (issue|error)|latency|packet loss|network down|internet issue|wifi error|wired disconnect|vpn issue|internet speed|lan access|guest network|home|office|lan|connection|connecting|network)\\b"
+          ],
+          "Security & Vulnerabilities": [
+            "\\b(vulnerability|remote host|antivirus shutdown|antivirus (error|disabled)|defender|crowdstrike|mcafee|endpoint protection|soc|dlp|xdr|microsoft xdr|security breach|malware|phishing|unauthorized access|virus detected|threat found|intrusion|ransomware|buffer overflow|missing updates|c2 detection|isolated|vulnerable software|out-of-bounds write vulnerability|stack-based)\\b"
+          ],
+          "Authentication & Login": [
+            "\\b(login failed|sign[- ]?in|sign in failed|authentication error|password issue|invalid credentials|login problem|account locked|account disabled|sso error|two[- ]?factor|mfa failure|otp failed)\\b"
+          ],
+          "Email & Communication": [
+            "\\b(email (error|issue|problem)|outlook (error|not opening)|exchange error|mail not sending|mailbox full|smtp error|imap error|mapi error|email delivery failed|teams (error|not working)|skype for business)\\b"
+          ],
+          "Printing & Devices": [
+            "\\b(printer (error|issue|problem)|print failed|printer offline|scanner issue|device not detected|usb error|driver missing|printer jam|print spooler error)\\b"
+          ],
+          "Database & Storage": [
+            "\\b(database (error|issue|problem)|sql error|sql server|oracle error|db connection failed|query timeout|storage full|disk error|data loss|backup failed|restore failed|snapshot error)\\b"
+          ],
+          "Configuration & Settings": [
+            "\\b(configuration (error|issue)|settings wrong|preferences not saved|policy error|group policy|gpo issue|config mismatch|registry error|ini file|config corrupted)\\b"
+          ],
+          "Access & Permissions": [
+            "\\b(access denied|permission error|unauthorized|restricted access|rights issue|role missing|privilege error|file permission|folder permission|admin rights|computer name|account login|credentials)\\b"
+          ],
+          "Performance & Latency": [
+            "\\b(slow|lag|delay|latency|sluggish|response time|timeout|high cpu|high memory|resource contention|system hang)\\b"
+          ],
+          "Collaboration & Sharing": [
+            "\\b(shared drive|file sharing|collaboration issue|team access|permissions error|sharepoint (error|issue)|onedrive (error|sync)|google drive|dropbox|teams share|sync)\\b"
+          ],
+          "User Experience & UI": [
+            "\\b(ui issue|user interface|menu missing|toolbar error|layout problem|button not working|screen freeze|display issue|ui glitch|dialog not responding)\\b"
+          ],
+          "Data & Reporting": [
+            "\\b(report issue|data mismatch|analytics error|metrics wrong|dashboard not loading|report failed|data incorrect|report not generated|etl failure|data pipeline error)\\b"
+          ],
+          "Browser & Web Access": [
+            "\\b(browser (error|issue)|chrome (error|crash)|edge (error|crash)|firefox (error|crash)|webpage not loading|http error|http 404|http 500|ssl error|certificate (error|expired)|tls error)\\b"
+          ],
+          "Office Applications": [
+            "\\b(word (error|issue)|excel (error|issue)|powerpoint (error|issue)|office crash|office not opening|macro error|spreadsheet issue|outlook crash)\\b"
+          ],
+          "CAD/BIM Applications": [
+            "\\b(autocad|auto[- ]?cad|civil3d|civil 3d|navisworks|infraworks|3ds max|3dsmax|maya|cad error|bim issue|drawing not opening|dwg error)\\b"
+          ],
+          "Virtualization & Remote Access": [
+            "\\b(vmware|virtualbox|virtual machine|remote desktop|rdp error|citrix|vdi issue|hyper[- ]?v|remote access failed)\\b"
+          ],
+          "Mobile & Device Management": [
+            "\\b(mobile app error|intune|mdm|device enrollment|phone issue|tablet issue|ios error|android error|mobile device management)\\b"
+          ],
+          "Backup & Recovery": [
+            "\\b(backup failed|restore failed|recovery error|snapshot error|restore point|disaster recovery|backup job failed)\\b"
+          ],
+          "Integration & API": [
+            "\\b(api error|integration failed|webhook issue|service call failed|json error|xml error|soap error|rest api fail)\\b"
+          ],
+          "Scheduler & Jobs": [
+            "\\b(job failed|task scheduler|cron error|batch job|automation failed|script error|etl job failed|scheduled task failed)\\b"
+          ],
+          "Updates & Notifications": [
+            "\\b(notification not received|alert missing|update notification|system alert|popup error|email alert failed)\\b"
+          ],
+          "General Errors": [
+            "\\b(error|issue|problem|failed|not working|doesn't work|does not work|broken|bug|unknown error)\\b"
+          ],
+          "Miscellaneous": [
+            "\\b(test|dummy|sample|unknown|other|misc|general|n/a|notcategorized|not categorized)\\b"
+          ]
+        },
+        "description": {
+          "Installation & Update": [
+            "\\b(update failed|update error|patch failed|patch error|auto[- ]?install|installation (error|issue)|install failed|install error|version mismatch|update pop[- ]?up|upgrade|hotfix|setup failed|deployment issue|update pending|update required|update not applied)\\b"
+          ],
+          "License & Activation": [
+            "\\b(license expired|license issue|license not found|license invalid|subscription expired|viewer mode|flexnet (error|issue)|activation (fail(ed)?|error|issue)|serial key|product key|registration failed|activation code)\\b"
+          ],
+          "Cloud Access & ACC": [
+            "\\b(acc access|autodesk construction cloud|autodesk cloud|cloud (sync|issue|error|timeout|disconnected|unavailable)|bim360|bim 360|bim 360 error|cloud login|cloud authentication|cloud upload fail)\\b"
+          ],
+          "Plugin / Add-in / Tools": [
+            "\\b(plugin (install|error|issue|request)|add[- ]?in|addin|pyrevit|revizto|rhino inside|extension|toolset|third[- ]?party plugin|plugin missing|plugin failed|addin not loading|add-in error)\\b"
+          ],
+          "Application Errors & Crashes": [
+            "\\b(revit (not opening|does not open|won't open|closes|crash|crashes|fatal error|not launching|hangs|stops working)|application (error|crash|issue)|app (crash|error)|unexpected shutdown|program not responding|application freeze|software stopped|runtime error|fatal exception|dll error|stack trace)\\b"
+          ],
+          "System Performance & Hardware": [
+            "\\b(memory full|out of memory|insufficient memory|blue screen|bsod|device config|hardware issue|heating|overheat|video driver|graphics driver|gpu driver|performance issue|slow response|lagging|system freeze|cpu high|ram usage|disk full|low storage|disk io|iops)\\b"
+          ],
+          "PowerBi": [
+            "\\b(power ?bi|powerbi|power b i|visualization|dashboard|reporting|pbix|data model|power query|dataset error|report not loading|powerbi service|powerbi refresh failed)\\b"
+          ],
+          "File Access & Model": [
+            "\\b(file (corruption|access|issue|error|missing|locked|not found)|link model|model link|export|import|sync (fail(ure)?|error|issue)|save error|save failed|open model|model not loading|file locked|file not found|read[- ]?only file|file not accessible)\\b"
+          ],
+          "Software Requests": [
+            "\\b(trial version|plugin request|remove|uninstall|new software|software request|application request|install request|license request|request install)\\b"
+          ],
+          "Network & Connectivity": [
+            "\\b(zscaler|vpn|network (connectivity|issue|error|problem)|timeout|connection lost|connection error|proxy|proxy script|firewall|dns (issue|error)|latency|packet loss|network down|internet issue|wifi error|wired disconnect)\\b"
+          ],
+          "Security & Vulnerabilities": [
+            "\\b(vulnerability|remote host|antivirus shutdown|antivirus (error|disabled)|defender|crowdstrike|mcafee|endpoint protection|soc|dlp|xdr|microsoft xdr|security breach|malware|phishing|unauthorized access|virus detected|threat found|intrusion|ransomware)\\b"
+          ],
+          "Authentication & Login": [
+            "\\b(login failed|sign[- ]?in|sign in failed|authentication error|password issue|invalid credentials|login problem|account locked|account disabled|sso error|two[- ]?factor|mfa failure|otp failed)\\b"
+          ],
+          "Email & Communication": [
+            "\\b(email (error|issue|problem)|outlook (error|not opening)|exchange error|mail not sending|mailbox full|smtp error|imap error|mapi error|email delivery failed|teams (error|not working)|skype for business)\\b"
+          ],
+          "Printing & Devices": [
+            "\\b(printer (error|issue|problem)|print failed|printer offline|scanner issue|device not detected|usb error|driver missing|printer jam|print spooler error)\\b"
+          ],
+          "Database & Storage": [
+            "\\b(database (error|issue|problem)|sql error|sql server|oracle error|db connection failed|query timeout|storage full|disk error|data loss|backup failed|restore failed|snapshot error)\\b"
+          ],
+          "Configuration & Settings": [
+            "\\b(configuration (error|issue)|settings wrong|preferences not saved|policy error|group policy|gpo issue|config mismatch|registry error|ini file|config corrupted)\\b"
+          ],
+          "Access & Permissions": [
+            "\\b(access denied|permission error|unauthorized|restricted access|rights issue|role missing|privilege error|file permission|folder permission)\\b"
+          ],
+          "Performance & Latency": [
+            "\\b(slow|lag|delay|latency|sluggish|response time|timeout|high cpu|high memory|resource contention|system hang)\\b"
+          ],
+          "Collaboration & Sharing": [
+            "\\b(shared drive|file sharing|collaboration issue|team access|permissions error|sharepoint (error|issue)|onedrive (error|sync)|google drive|dropbox|teams share)\\b"
+          ],
+          "User Experience & UI": [
+            "\\b(ui issue|user interface|menu missing|toolbar error|layout problem|button not working|screen freeze|display issue|ui glitch|dialog not responding)\\b"
+          ],
+          "Data & Reporting": [
+            "\\b(report issue|data mismatch|analytics error|metrics wrong|dashboard not loading|report failed|data incorrect|report not generated|etl failure|data pipeline error)\\b"
+          ],
+          "Browser & Web Access": [
+            "\\b(browser (error|issue)|chrome (error|crash)|edge (error|crash)|firefox (error|crash)|webpage not loading|http error|http 404|http 500|ssl error|certificate (error|expired)|tls error)\\b"
+          ],
+          "Office Applications": [
+            "\\b(word (error|issue)|excel (error|issue)|powerpoint (error|issue)|office crash|office not opening|macro error|spreadsheet issue|outlook crash)\\b"
+          ],
+          "CAD/BIM Applications": [
+            "\\b(autocad|auto[- ]?cad|civil3d|civil 3d|navisworks|infraworks|3ds max|3dsmax|maya|cad error|bim issue|drawing not opening|dwg error)\\b"
+          ],
+          "Virtualization & Remote Access": [
+            "\\b(vmware|virtualbox|virtual machine|remote desktop|rdp error|citrix|vdi issue|hyper[- ]?v|remote access failed)\\b"
+          ],
+          "Mobile & Device Management": [
+            "\\b(mobile app error|intune|mdm|device enrollment|phone issue|tablet issue|ios error|android error|mobile device management)\\b"
+          ],
+          "Backup & Recovery": [
+            "\\b(backup failed|restore failed|recovery error|snapshot error|restore point|disaster recovery|backup job failed)\\b"
+          ],
+          "Integration & API": [
+            "\\b(api error|integration failed|webhook issue|service call failed|json error|xml error|soap error|rest api fail)\\b"
+          ],
+          "Scheduler & Jobs": [
+            "\\b(job failed|task scheduler|cron error|batch job|automation failed|script error|etl job failed|scheduled task failed)\\b"
+          ],
+          "Updates & Notifications": [
+            "\\b(notification not received|alert missing|update notification|system alert|popup error|email alert failed)\\b"
+          ],
+          "General Errors": [
+            "\\b(error|issue|problem|failed|not working|doesn't work|does not work|broken|bug|unknown error)\\b"
+          ],
+          "Miscellaneous": [
+            "\\b(test|dummy|sample|unknown|other|misc|general|n/a|notcategorized|not categorized)\\b"
+          ]
+        },
+        "close_notes": {
+          "Restart/Reset": [
+            "\\b(reset|restart|reboot|power cycle|shutdown and start|system reset|soft reset|hard reset|rebooted system)\\b"
+          ],
+          "Install/Reinstall": [
+            "\\b(reinstall|reinstalled|rollback|installing|fresh install|installation again|clean install|install anew|repackaged)\\b"
+          ],
+          "Replacement": [
+            "\\b(replace|replaced|change|profile|swap|new config|hardware replaced|component replaced|new device issued)\\b"
+          ],
+          "Update/Patch": [
+            "\\b(patch|patched|upgrade|upgraded|hotfix|update applied|update installed|update completed|patch deployed)\\b"
+          ],
+          "Outage/Failure": [
+            "\\b(downtime|failure|service down|system outage|outage resolved|failure fixed|service restored)\\b"
+          ],
+          "Performance Tuning": [
+            "\\b(scale|optimize|optimized|tune|tuned|performance improved|system tuned|performance fix)\\b"
+          ],
+          "VPN": [
+            "\\b(zscaler|vpn|vpn reset|vpn reconnect|vpn reconfigured|clear vpn|vpn credentials reset)\\b"
+          ],
+          "Sync Operation": [
+            "\\b(sync|resync|synchronization|resynchronization|sync fixed|sync restored|sync resumed)\\b"
+          ],
+          "Communication": [
+            "\\b(contacted|informed|resolved itself|user notified|communicated|user updated|user informed|notified user)\\b"
+          ],
+          "Documentation": [
+            "\\b(logged|documented|noted|recorded|ticket updated|case noted|documented steps|kb updated)\\b"
+          ],
+          "Escalation": [
+            "\\b(escalated|escalated to L2|sent to L2|sent to vendor|raised to support|escalated to management|forwarded to higher support|escalation initiated)\\b"
+          ],
+          "Monitoring": [
+            "\\b(monitored|watching|tracking|observed|kept under observation|system monitored|follow up monitoring|monitoring continued)\\b"
+          ],
+          "Workaround": [
+            "\\b(workaround applied|temporary fix|manual workaround|alternative solution|quick fix|stopgap)\\b"
+          ],
+          "Closure": [
+            "\\b(closed|resolved|completed|ticket closed|case closed|incident closed|issue closed|marked resolved)\\b"
+          ],
+          "Rollback": [
+            "\\b(rollback|rolled back|restore previous version|downgraded|reverted change)\\b"
+          ],
+          "Vendor Fix": [
+            "\\b(vendor fix|vendor patch|waiting for vendor|vendor resolution|vendor provided fix)\\b"
+          ],
+          "Permanent Resolution": [
+            "\\b(permanent fix|final resolution|issue resolved permanently|root cause fixed|rca completed)\\b"
+          ],
+          "User Action": [
+            "\\b(user resolved|user fixed|user confirmed|self resolved|user performed steps)\\b"
+          ]
+        },
+        "work_notes": {
+          "Communication & Follow-Up": [
+            "\\b(user contacted|awaiting response|escalated to|follow[- ]?up|called user|emailed user|waiting for reply|user updated|user informed|followed up|checked with user|left voicemail)\\b"
+          ],
+          "Investigation & Diagnosis": [
+            "\\b(debugged|debugging|replicated issue|root cause identified|drivers|troubleshoot(ed)?|troubleshooting|analysis done|investigated|diagnosed|issue reproduced|error traced|logs analyzed|log review)\\b"
+          ],
+          "Monitoring & Validation": [
+            "\\b(monitored|validated|checked logs|observed|watching system|tracking issue|system check|validation done|confirmed fix|tested resolution|smoke tested)\\b"
+          ],
+          "Escalation & Collaboration": [
+            "\\b(escalated to vendor|escalated to L2|collaborated with team|worked with support|engaged SME|consulted expert|contacted vendor|vendor engaged)\\b"
+          ],
+          "Resolution Actions": [
+            "\\b(applied fix|implemented solution|temporary workaround|permanent fix|resolved issue|patch applied|fix deployed|code change|config update)\\b"
+          ],
+          "Root Cause Analysis": [
+            "\\b(root cause analysis|rca|cause identified|incident analysis|problem determination|postmortem)\\b"
+          ],
+          "Testing & Verification": [
+            "\\b(testing done|verified|validation complete|fix tested|qa passed|confirmed resolution|user acceptance tested)\\b"
+          ],
+          "Knowledge Base Reference": [
+            "\\b(kb article|knowledge base|documentation referred|manual consulted|reference article|wiki updated)\\b"
+          ],
+          "Pending External": [
+            "\\b(waiting for vendor|awaiting external|third party pending|external dependency|awaiting supplier)\\b"
+          ],
+          "Monitoring Notes": [
+            "\\b(monitoring continued|observed over time|hourly checks|daily checks|monitoring scheduled)\\b"
+          ],
+          "Miscellaneous": [
+            "\\b(test|dummy|sample|other|misc|general|n/a|notcategorized|not categorized)\\b"
+          ]
+        }
+      }
+    }
+  ]
+}
